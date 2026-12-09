@@ -1,0 +1,501 @@
+,track_id,artists,album_name,track_name,popularity,duration_ms,explicit,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,time_signature,track_genre
+4797,7wP9WrSAnNgJqS48KRPyWs,Dustin O'Halloran,Like Crazy (Original Motion Picture Score),Departures n1,25,115640,False,0.436,0.0949,3,-18.795,1,0.0482,0.992,0.938,0.0994,0.0338,160.164,3,ambient
+64070,1K85hQzQjbhITcbBPVUBHF,Louis Armstrong,Anthems for Witches 2022,The Skeleton In The Closet - Single Version,0,191200,False,0.686,0.351,7,-10.44,0,0.122,0.91,2.22e-05,0.509,0.683,74.827,4,jazz
+93696,4eyUfu56JmWzuOKr41Y2xy,Sergei Lemeshev;Евгений Белоусов;Валентина Петрова;Boris Khaikin;Оркестр Большого театра,"Tchaikovsky: Eugene Onegin, Op. 24","Eugene Onegin, Op. 24, Act I Scene 1: No. 5a, Scene and Quartet ""Mes-dames! Ya na sebya vzyal smelost""",3,111611,False,0.399,0.101,7,-17.888,1,0.0498,0.966,0.0,0.19,0.21,127.066,3,romance
+47347,4WJTKbNJQ41zXnb84jSWaj,Sepultura,Groove Metal Roots & Branches,Roots Bloody Roots,0,212253,False,0.435,0.874,0,-6.664,1,0.123,0.000337,0.0419,0.311,0.265,120.167,4,hard-rock
+30480,2qZBjaOuBM8M883Bj5mk4R,ILLENIUM;Sueco;Trippie Redd,Top of the Rock,Story of My Life (Heavy Edit) - Remix,0,240608,False,0.537,0.884,0,-4.088,0,0.0428,0.0121,1.71e-06,0.113,0.397,97.024,4,edm
+57672,246ton97bgCFoFWGbQnsTg,Bhuvan Bam;Lost Stories;somanshu,Heer Ranjha (Lost Stories & somanshu Remix),Heer Ranjha (Lost Stories & somanshu Remix),43,181714,False,0.631,0.674,2,-5.619,1,0.034,0.173,9.26e-06,0.299,0.276,104.901,1,indie
+99120,6HUOCgFiY7Zl58vyDQODa0,Bryan Adams,Weihnachten Playlist,Christmas Time,0,243057,False,0.503,0.582,0,-4.324,1,0.0253,0.472,0.0,0.103,0.326,77.321,4,singer-songwriter
+108282,3x8emexoUiq5vLiKOybG4f,Orquesta Color Tango De Roberto Alvarez,Tango a Pugliese Con estilo para bailar Vol. 3,Tu pálida voz,21,151954,False,0.343,0.414,2,-9.392,0,0.0481,0.607,0.00132,0.111,0.58,182.141,3,tango
+14005,0dF7HP4wDwxCtID3mXpdYX,CoComelon,"CoComelon Kids Hits, Vol. 1",Baa Baa Black Sheep,68,147780,False,0.711,0.396,0,-11.266,1,0.0486,0.829,3e-05,0.119,0.969,199.955,4,children
+37544,21yb68q7yxmUVDdMzp3kDu,Dj Tg Da Inestan;DJ PH DA SERRA;Dj Wesley Gonzaga;Dj Nattan;Dj Luizin;DJ João da Inestan,Meu Cotiadiano,Meu Cotiadiano,47,131369,True,0.873,0.396,4,-6.494,1,0.505,0.617,0.0,0.0855,0.558,86.517,5,funk
+106512,3HK6ap947pBJ26VEY5isXr,Wahlberg,Mot toppen,Mot toppen,38,291642,False,0.869,0.469,0,-7.149,1,0.104,0.721,0.0,0.207,0.756,119.948,4,swedish
+28796,1FaBhUg1WojOEMpTCWUzDQ,Horace Andy,Serious Times,Rumors Of War,26,238506,False,0.701,0.518,7,-9.114,1,0.0615,0.212,0.0,0.455,0.609,81.162,4,dub
+28981,5Wu5OEKxm5RLC3ZnaPVcWc,Sarantis,"Master of Bouzouki, Vol. 6 (Nights in Pireus)",Maria,24,261079,False,0.55,0.988,5,-2.939,1,0.0404,0.176,0.00481,0.11,0.976,175.888,4,dub
+24544,0GQ6hfhyyeNeVHYKc6guE3,Drexciya,Journey of the Deep Sea Dweller II,Davey Jones Locker,9,194856,False,0.601,0.922,11,-14.379,0,0.058,0.0106,0.709,0.0857,0.626,100.859,4,detroit-techno
+14107,4O0TO5xWlEKH8Aqo0YvCTT,CoComelon,Nursery Rhymes by CoComelon,Johny Johny Yes Papa,44,110031,False,0.932,0.194,9,-15.76,1,0.047,0.552,0.0,0.0919,0.942,119.965,4,children
+98517,6XWxPsqxEdCt8NapLNqp30,Alan Menken;Disney,"Arielle, die Meerjungfrau (Deutscher Original Film-Soundtrack)",In ihrer Welt,24,86120,False,0.215,0.298,7,-12.012,1,0.0341,0.794,0.717,0.302,0.109,90.019,4,show-tunes
+4598,6d3RIvHfVkoOtW1WHXmbX3,Little Symphony,Serenity,Margot,27,45714,False,0.269,0.142,0,-23.695,1,0.0509,0.866,0.904,0.114,0.321,67.872,3,ambient
+60523,5x6z3EzVJqHb7IxAaI8Qgd,Vybz Kartel,Compass,Compass,21,228466,True,0.702,0.562,9,-8.636,0,0.538,0.168,9.26e-06,0.0715,0.498,138.148,5,j-dance
+54664,5pYFwY1Jc2fYBmkjykdW5g,Yosi Horikawa,Vapor,Starlings,10,293624,False,0.446,0.955,2,-12.47,1,0.182,0.00392,0.722,0.761,0.289,163.976,4,idm
+85833,1LTdZtCjUUn6ptIpu3ZPlZ,Planet Hemp,A Invasão do Sagaz Homem Fumaça,Test Drive de Freio de Camburão,36,211506,False,0.435,0.946,7,-5.577,1,0.258,0.00307,0.0,0.64,0.536,97.211,4,punk-rock
+26523,6RnMYLp0MldyRgaRlKA00z,Jon Sarta,Magic Kingdom Piano Classics,Scales and Arpeggios,22,89685,False,0.839,0.0555,7,-24.751,1,0.092,0.995,0.78,0.101,0.983,111.921,4,disney
+85913,5moTxUGPZXgGmosl4rIELm,Sex Pistols,"Never Mind The Bollocks, Here’s The Sex Pistols",Anarchy In The UK,62,212480,False,0.359,0.949,0,-7.649,1,0.101,0.0556,0.000396,0.236,0.212,134.118,4,punk-rock
+109189,3APNvKcu4sRuNmb8sd624I,Droplex,Minimal Storms,Dinamo,0,375066,False,0.799,0.741,0,-14.693,1,0.109,0.00433,0.907,0.0862,0.266,128.0,4,techno
+87821,1dDbLpPDquPovTN96MQbCy,Memphis La Blusera,Medias Negras,Monton De Nada,42,252706,False,0.58,0.768,9,-9.955,1,0.0337,0.166,0.0051,0.503,0.709,119.455,4,r-n-b
+68955,2bpAc1gfwkDc8BYTbblAaf,J Balvin;Nicky Jam;French Montana,Musica Reggaeton,Ay Vamos - Remix,35,296426,True,0.718,0.801,1,-4.319,0,0.081,0.141,0.000526,0.0743,0.884,173.962,4,latino
+67091,3S98gqCoHJfmr8QP0tWVL7,Feid,Halloween con perreito,Feliz Cumpleaños Ferxxo,0,155960,False,0.865,0.573,5,-5.501,1,0.0678,0.0863,0.0,0.305,0.563,94.999,4,latin
+1964,1YhKAndvOzmyVnomGV7Gs6,The Daktaris,Soul Explosion,Voodoo Soul Stew,16,267360,False,0.822,0.68,9,-6.997,0,0.211,0.441,0.0513,0.0645,0.965,100.244,4,afrobeat
+28498,4quMKC0GMCRSijcPHlGHka,Horace Andy,Serious Times,Serious Times,30,256986,False,0.576,0.423,0,-8.831,1,0.264,0.405,0.0,0.0966,0.334,162.04,4,dub
+71872,5ohfpKB5tt275f4Y4lQ9F7,Slayer,Reign In Blood (Expanded),Angel Of Death,60,291773,False,0.326,0.995,1,-4.38,1,0.147,9.41e-05,0.386,0.145,0.092,105.459,4,metal
+67251,5FnXpfVnx5bIza2T90Sqg0,Jhayco;Bad Bunny,Halloween 2022 Perreo Vol. 5,CÓMO SE SIENTE - Remix,0,227520,True,0.807,0.606,3,-8.871,0,0.0872,0.0946,0.0,0.119,0.304,92.988,4,latin
+54938,3J94hQqXFN1gy56b3n9UCD,Mokhov,Halcyon Days,Fragments of Hope,8,265631,False,0.695,0.603,3,-7.741,1,0.0486,0.171,0.28,0.13,0.629,102.966,4,idm
+28687,4Asr5wGaWknEpK9dKcSH5v,Horace Andy,Serious Times,Rastafari,28,234360,False,0.732,0.424,0,-10.875,1,0.208,0.163,0.0,0.338,0.582,83.699,4,dub
+35722,6eS0ROvExh0JEx0oDfoSAv,Bell Marques,Só as Antigas (Ao Vivo),100% Você - Ao Vivo,39,184021,False,0.711,0.946,9,-4.871,1,0.0339,0.0997,0.000565,0.455,0.782,111.966,4,forro
+82191,6sLfxJeJB7wuekjHsZMJY4,The Smithereens,Smithereens 11,Yesterday Girl,29,207266,False,0.654,0.884,8,-8.366,1,0.0299,0.0606,2.49e-06,0.318,0.966,124.869,4,power-pop
+36133,4TDh2sMmrfbzx7kfW4CoQP,Alex Keeper,Remember These Days,Remember These Days,61,154138,False,0.701,0.596,4,-10.755,1,0.0338,0.543,0.881,0.23,0.173,115.983,4,french
+103929,3OnCuJmMGAGCu59ixJnMFK,Joel Adams,Fake Friends,Fake Friends,49,174774,False,0.628,0.594,0,-4.44,1,0.194,0.00418,0.0,0.285,0.648,172.022,4,soul
+2371,35BubUYbG7gQfwnVkg58zW,Grouplove,All Out Alternative,Tongue Tied,0,218013,False,0.56,0.936,3,-5.835,1,0.0439,0.00832,0.0,0.161,0.371,112.96,4,alt-rock
+9097,52gGYiO7QQtQMpvF8OBHDV,Lulu Santos,Só as Melhores do Pop Rock Brasileiro,Um certo alguém,0,213573,False,0.684,0.708,9,-11.404,1,0.0299,0.513,2.19e-06,0.088,0.84,134.685,4,brazil
+26325,3FhBh1THunMRPFo1vIOf5f,Esme Kaislakari;Eija Ahvo;Antti L.j. Pääkkönen;Amy Burgess;Aaro Wichman;Encanto - Cast,Encanto (Alkuperäinen Soundtrack),Jokainen,24,278440,False,0.555,0.494,11,-9.738,1,0.0684,0.586,2.3e-06,0.101,0.35,113.362,4,disney
+76486,1wVUMLb3gQ2GJWHlxecq4Y,Epica,Live At Paradiso,Cry For The Moon - Live At Paradiso,24,478500,False,0.465,0.81,2,-7.454,0,0.0454,0.00913,0.000138,0.974,0.216,89.936,4,opera
+97368,4ZTzlwg8HKlTtGOEfphhfW,Rick & Renner,Rick e Renner e Você (Ao Vivo),Ela é demais,48,216560,False,0.617,0.653,5,-7.368,1,0.0312,0.44,0.0,0.888,0.307,140.023,4,sertanejo
+105471,3iTdLZ7KEughsVMtBMqXDd,Beat Oven,Bapelujah,High Again,9,77307,False,0.834,0.489,9,-8.425,0,0.0917,0.949,0.124,0.132,0.626,79.956,4,study
+81772,3FLJR1N1dxOYEpZCsTX8p6,Ayushmann Khurrana,Bareilly Ki Barfi,Nazm Nazm feat. Ayushmann Khurana,66,194634,False,0.555,0.496,9,-7.175,1,0.0329,0.64,0.0,0.0767,0.391,82.229,4,pop
+67301,6rPO02ozF3bM7NnOV4h6s2,Luis Fonsi;Daddy Yankee;Justin Bieber,Despacito Feat. Justin Bieber (Remix),Despacito - Remix,72,228826,False,0.653,0.816,2,-4.353,1,0.167,0.228,0.0,0.0967,0.816,178.085,4,latin
+2598,5le94AmYDEMG15R5iRfgxJ,Divididos,Rock x siempre,Ala Delta,0,354746,False,0.555,0.622,9,-12.245,1,0.031,0.00208,0.162,0.147,0.734,156.415,4,alt-rock
+19723,0cBKPAPnFdtBFjDpTYJeI7,Upchurch,King of Dixie,White Lightning,45,231232,True,0.792,0.577,7,-9.651,1,0.0952,0.0471,2.83e-06,0.167,0.541,139.99,4,country
+5310,1X6P1bmORix03PpL5oIxRj,Kijugo,Fukashigi no Carte but is it okay if it's lofi?,Fukashigi no Carte but is it okay if it's lofi?,50,165000,False,0.792,0.138,2,-17.393,0,0.0832,0.949,0.942,0.124,0.434,80.028,4,anime
+99689,3ZiQhpxFm0a0enRUkeeTfl,Ane Brun,JULPYNTA,The First Day Of Christmas,0,189109,False,0.374,0.203,10,-12.595,1,0.0331,0.895,0.000479,0.263,0.32,134.146,3,singer-songwriter
+48359,6s4kWgzQwsueo3mfllY1s6,The Notorious B.I.G.;Eminem,Born Again,Dead Wrong (feat. Eminem) - 2005 Remaster,57,297426,True,0.682,0.92,10,-1.544,1,0.278,0.177,0.00158,0.0443,0.835,82.228,4,hardcore
+7560,3flMzIEQvIq9dmNd8LVYnK,The Avett Brothers,Four Thieves Gone - The Robbinsville Sessions,"Left on Laura, Left on Lisa",25,239866,False,0.421,0.494,7,-7.892,1,0.032,0.176,0.00013,0.103,0.491,158.831,3,bluegrass
+30799,1KPjCjJ7VqR9GFLYBA4L8H,Alle Farben;Moss Kena,From The Ashes - New Beats,Forgot How to Love,0,149055,False,0.579,0.87,7,-5.909,1,0.198,0.0268,0.0,0.446,0.557,123.892,4,edm
+99429,18GiV1BaXzPVYpp9rmOg0E,Bob Dylan,The Freewheelin' Bob Dylan,Blowin' in the Wind,68,165426,False,0.38,0.0993,2,-20.567,1,0.0509,0.914,2.32e-05,0.0605,0.44,174.874,4,singer-songwriter
+6571,0jRdMXriTIWk0Bjr3ZSp49,Cadaveria,Horror Metal (Undead Edition),Flowers in Fire,18,411605,False,0.462,0.744,11,-8.118,0,0.0424,7.97e-05,0.0854,0.287,0.0621,134.063,4,black-metal
+62979,6qSn3UidshFbbzxhvId2wf,Creep Hyp,イト,君が猫で僕が犬,35,224906,False,0.726,0.738,0,-4.952,1,0.0243,0.23,0.000111,0.311,0.916,105.99,4,j-pop
+28691,0JEhWhDWQEDDbgBPcpby41,Horace Andy,Serious Times,Life,28,262026,False,0.714,0.546,9,-8.493,0,0.397,0.194,0.0,0.118,0.578,171.874,4,dub
+44314,3THdexHRmED4euIY91Zrxc,3 Doors Down,Away From The Sun,Away From The Sun,57,232066,False,0.541,0.677,0,-6.211,1,0.0271,0.0244,0.0,0.0854,0.237,131.922,4,grunge
+23973,3Zg6kO3S4FQ0jMfTIgHzyl,GAMPER & DADONI;De Hofnar,Oxas,Oxas,54,301174,False,0.756,0.591,2,-8.749,0,0.03,0.0276,0.391,0.0947,0.481,125.003,4,deep-house
+72871,7dXBggCaOLv8WIjSttr82H,AVOID,Alone,28 Days,24,225586,True,0.449,0.961,6,-4.174,1,0.0766,3.36e-05,0.146,0.0882,0.337,112.023,4,metalcore
+88586,2YVn2wkwLYSVkSV6qgKIPg,Kevin Martes 13,Inmortal,Jarabe - Remastered,54,142814,False,0.666,0.828,10,-5.896,0,0.0564,0.0463,0.0,0.354,0.69,97.992,4,reggae
+4413,51wV3bwTnQMNe4lZHiacGs,Ilya Beshevli,Deja Vu,Compassion,51,186520,False,0.11,0.266,0,-14.371,0,0.0411,0.618,0.917,0.143,0.134,83.607,4,ambient
+100542,5R0lYQFdOTYaX3K2QUkaOI,Los Auténticos Decadentes;Julieta Venegas,Gamba - Los Retro,No Me Importa el Dinero (feat. Julieta Venegas) [Vivo],36,234985,False,0.628,0.762,9,-5.286,1,0.03,0.348,0.0,0.774,0.809,90.012,4,ska
+91890,2mLYjGJ1Fl4qNept7opf7Y,Counting Crows,Rock Workout 2023,Mr. Jones,1,272733,False,0.571,0.836,0,-5.556,1,0.0371,0.194,4.09e-06,0.182,0.73,141.612,4,rock
+25671,71au85QKTQzR2Rc4SH5R63,Akcent,Czar Miłości,Twe Czarne Oczy,31,277002,False,0.783,0.589,4,-13.208,0,0.0339,0.237,0.0,0.279,0.86,140.262,4,disco
+36702,7Bz5B6hEU5TS145QYTfc3k,Soolking;Boro Boro,Suavemente,Suavemente,73,157714,True,0.854,0.682,7,-5.212,1,0.053,0.335,0.000926,0.0569,0.507,140.019,4,french
+1907,1xDeDsNoBNyBidVQKPnWXE,Menahan Street Band,Make the Road By Walking,Home Again,52,202240,False,0.587,0.732,5,-8.097,1,0.0317,0.055,0.924,0.247,0.747,96.848,4,afrobeat
+89211,70rQq4iMDKjX8UlG7QlHUa,Daddy Yankee;Bad Bunny,Reggeaton Imperdible,X ÚLTIMA VEZ,2,192477,True,0.812,0.855,7,-3.725,1,0.0554,0.0789,0.000167,0.108,0.573,90.04,4,reggaeton
+73892,0E62Lo1ctoobA50lkrl62m,Laurent Garnier,Unreasonable Behaviour,City Sphere,18,373640,False,0.437,0.648,1,-11.629,1,0.0611,0.113,0.925,0.164,0.194,128.044,4,minimal-techno
+73478,3UX3J9E7klcaGmMyFc9Ckt,Louie Cut,Felicidade (EP),Felicidade,21,410078,False,0.799,0.603,11,-11.2,0,0.0563,0.000202,0.816,0.104,0.152,127.004,4,minimal-techno
+50052,3wMAVZZwDhaMRS6rpHEU3S,Barilari;Jens Johansson;Emppu Vuorinen;Sami Vänskä;Jukka Nevalainen,Barilari,Y las Sombras Quedarán Atrás,32,433066,False,0.485,0.809,6,-5.558,1,0.037,0.000635,0.0139,0.103,0.26,133.527,4,heavy-metal
+104273,5OaqffbeQyVVqtnA71Ci7K,Estopa,Estopa,Por la Raja de Tu Falda,63,202826,False,0.759,0.722,9,-9.906,0,0.0765,0.323,0.0,0.719,0.928,97.518,4,spanish
+74108,3myP5D9V78ayZyEb7cUGRw,Clarice Falcão,Problema Meu,Banho de Piscina,46,202213,False,0.654,0.707,9,-5.103,0,0.0326,0.263,0.0,0.0736,0.7,126.038,4,mpb
+5996,6AkgUeyAQrfkyqUflI6Mai,Kballero Rap,Baki. Convictos Condenados Rap,Baki. Convictos Condenados Rap,33,162262,False,0.71,0.86,2,-8.416,1,0.454,0.342,0.0,0.0355,0.781,98.045,4,anime
+27546,3kxgnaaJowyIo8Qnwx6w3f,Drumsound & Bassline Smith;Fleur,Wall of Sound,One In A Million,18,172053,False,0.49,0.845,2,-3.534,0,0.0484,0.00636,0.0,0.449,0.511,173.977,4,drum-and-bass
+9986,3uQwNZP7npNIGFvE3gk47Z,Gabi Sampaio,Até Que Toda Terra Cante,Bom Perfume,43,486332,False,0.468,0.435,7,-9.593,1,0.031,0.253,0.0,0.268,0.0406,141.803,4,brazil
+106963,0yUDknliFXMNyoyJxLpcFg,Veronica Maggio,"20 Questions (From ""Bergman’s Reliquary"")","20 Questions - From ""Bergman’s Reliquary""",35,220688,False,0.713,0.624,5,-5.392,1,0.0784,0.379,1.83e-05,0.0775,0.481,110.002,4,swedish
+10722,42K9hlQFTtleHh2bl9tHOX,Deekline;Trigga;David Boomah;Specimen A;Navigator,General Levy presents Welcome To The Jungle + Mix by Deekline & Ed Solo,Duppy Destroyers - Jungle Roller Mix,11,325517,False,0.595,0.943,6,-1.664,1,0.0448,0.0175,7.31e-05,0.0902,0.741,174.028,4,breakbeat
+96056,35hcTbiin6rMydWixorzN5,Arlindo Cruz;Caetano Veloso,Batuques do Meu Lugar (Ao Vivo),Trilha do Amor - Ao Vivo,46,241173,False,0.437,0.729,2,-7.84,0,0.0643,0.646,0.0,0.982,0.658,84.068,4,samba
+56291,6iUGnSHReCwgHA00XVKPPe,Owl City,Pop Christmas 2022,Peppermint Winter,0,240560,False,0.451,0.803,0,-4.932,1,0.0398,0.208,0.0,0.0764,0.145,153.95,3,indie-pop
+67790,3y6xF1z5uAMMySr3ilTBt2,Greeicy;Nacho,Regageton Para Niños,Destino,1,180480,False,0.708,0.76,0,-3.02,1,0.0934,0.0104,8.35e-06,0.0462,0.706,188.124,4,latin
+57959,1170VohRSx6GwE6QDCHPPH,The Backseat Lovers,When We Were Friends,Kilby Girl,78,282205,False,0.329,0.444,1,-9.973,1,0.0417,0.0578,0.0352,0.113,0.225,162.279,4,indie
+104503,13R83fXONYeyPi3LAigRzz,Coti;Enrique Iglesias,¿Dónde Están Corazón?,¿Dónde Están Corazón?,24,224240,False,0.66,0.506,9,-9.375,1,0.0333,0.6,1.57e-05,0.102,0.722,83.968,4,spanish
+47635,24POLNX0OpqDtFDYHJ4WlX,Charlie Brown Jr.,100% Charlie Brown Jr - Abalando A Sua Fábrica,"Você Vai De Limusine, Eu Vou De Trem",38,177533,False,0.155,0.916,1,-6.783,1,0.0846,0.00191,0.0231,0.0984,0.595,164.085,4,hard-rock
+10474,2tKXrorgfX5RzIyuHlv8Dn,Drumattic Twins,Heads Up High / 8-Track,8-Track,14,175145,False,0.677,0.931,1,-2.038,1,0.0491,0.000879,0.892,0.0137,0.962,131.941,4,breakbeat
+104623,7M65iLprqQ9UJNqer4g6AM,M-Clan,Usar Y Tirar,Llamando a la tierra - Serenade From the Stars,58,244533,False,0.521,0.882,9,-6.51,0,0.0797,0.0918,6.5e-05,0.204,0.401,116.902,4,spanish
+108929,7p00m6KWofT0FGWEQoGEQQ,Juan D'Arienzo,Juan D'arienzo 1937 - 1938,Indiferencia (Con Alberto Echague),15,154070,False,0.794,0.128,7,-13.13,0,0.163,0.94,0.0,0.258,0.642,129.111,4,tango
+29605,7BXxWRoGwvz5LK2n59yCyd,Zomboy;rx Soul,Born To Survive,Born To Survive,47,238500,True,0.486,0.942,1,-1.644,1,0.204,0.0016,0.0052,0.256,0.284,75.376,4,dubstep
+39331,500hxs47KTq9qcZudkUOmK,Hans Zimmer;Gavin Greenaway;The Lyndhurst Orchestra,Hans Zimmer: Epic Scores,"Am I Not Merciful? - From ""Gladiator"" Soundtrack",13,393466,False,0.0727,0.0799,2,-21.192,0,0.0402,0.117,0.559,0.112,0.0368,78.916,4,german
+28377,0gVtTa42rQFm2gW1uGSxKu,if found,Dead of Night,Dead of Night,42,233333,False,0.469,0.868,2,-4.342,1,0.138,0.0064,0.000734,0.357,0.169,179.992,4,dub
+40251,1RNCTxPw7NDPcIUOHzuOb9,Kemuel,Clássicos,Eu Navegarei,43,190041,False,0.403,0.267,9,-9.673,0,0.0263,0.804,0.0,0.135,0.26,92.052,4,gospel
+92694,7J5tyfg3OYVNR97KH66ovw,Ricky Nelson;The Stone Canyon Band,Garden Party,Garden Party,56,229800,False,0.774,0.247,2,-21.657,1,0.0779,0.786,0.0186,0.116,0.803,143.955,4,rockabilly
+89431,4npXGz7CmayWQ0gIfMldbF,Chris Jedi;Anuel AA;Chencho Corleone;Ñengo Flow,Esto me suena a Farra,La Llevo Al Cielo,2,254920,True,0.795,0.845,9,-3.809,0,0.135,0.105,1.14e-05,0.172,0.769,170.023,4,reggaeton
+73890,6nlGtvVM4yoHffJzHYShVx,Fritz Kalkbrenner,Grand Départ,Cerulean,18,351496,False,0.708,0.682,10,-13.588,1,0.0333,0.00285,0.838,0.0882,0.347,123.943,4,minimal-techno
+80624,2NouPVwXUlBF0wDm5bpAbp,Udit Narayan;Alka Yagnik,Dil Chahta Hai,Jaane Kyon Log Pyar,58,289386,False,0.607,0.526,4,-9.111,1,0.066,0.0185,0.00173,0.227,0.341,190.019,4,pop-film
+34560,5ns7DhFYjyzlPKRC2JdIrD,Divya Kumar;Shruti Pathak,Bhammariyo,Bhammariyo,35,233644,False,0.553,0.74,7,-5.847,0,0.0663,0.681,0.0,0.0843,0.665,177.005,3,folk
+78641,5DOalxLZY2GmlEJQqBx2wB,Jürgen Drews;Ben Zucker,Ein Bett im Kornfeld,Ein Bett im Kornfeld,28,179213,False,0.649,0.912,9,-3.962,1,0.0589,0.0337,0.0,0.145,0.806,118.022,4,party
+100802,5JdWKsA1x4DOpn8w25vJHg,AFI,Bodies,Begging For Trouble,34,140579,False,0.53,0.963,7,-3.662,1,0.0562,0.000245,0.0205,0.2,0.507,105.029,4,ska
+56355,0Qj4YyHTtV01Fvfl2fibea,Paravi,Cloud 9,Cloud 9,60,142000,False,0.53,0.268,0,-9.799,1,0.0332,0.862,0.0,0.0936,0.338,113.715,4,indie-pop
+109011,5YaskwnGDZFDRipaqzbwQx,ATB;Topic;A7S,Your Love (9PM),Your Love (9PM),78,150052,False,0.669,0.784,7,-5.603,1,0.112,0.194,6.28e-06,0.115,0.517,125.993,4,techno
+97283,0gmdEIvhPkw7WiNO27WXxr,Diego & Victor Hugo,Prefiro Nem Perguntar (Ao Vivo),Prefiro Nem Perguntar - Ao Vivo,49,175786,False,0.525,0.746,4,-4.917,0,0.0508,0.337,0.0,0.444,0.425,107.106,4,sertanejo
+69496,578BrLo7Sv6806cSdUj53r,Sujatha;Vidya Viswambaran,Sathyam (Original Motion Picture Soundtrack),Kuttikkurumbi,27,266720,False,0.689,0.77,4,-7.342,0,0.195,0.38,0.0,0.0974,0.602,99.992,4,malay
+53757,4tERsdVCLtLtrGdFBf9DGC,Daya,New,New,65,230879,True,0.715,0.742,0,-4.331,1,0.0347,0.052,2.47e-05,0.364,0.322,106.971,4,house
+1895,3BT0bKpJTZWYNuH5epKyOT,Samuca e a Selva,Ditados Populares Dançantes,Sincronia,16,212683,False,0.791,0.546,11,-8.81,0,0.0436,0.034,0.0211,0.0464,0.843,100.064,4,afrobeat
+39155,2XWjPtKdi5sucFYtVav07d,Zedd;Katy Perry,365,365,66,181899,False,0.745,0.693,2,-5.479,0,0.034,0.339,0.0,0.123,0.248,98.039,4,german
+110670,5AOlLWl9KE6MRpTCqUprNd,Husman,Arrival,Arrival,50,133124,False,0.783,0.886,4,-6.404,0,0.331,0.0125,0.508,0.56,0.391,128.071,4,trance
+69069,1oR0JPBlacz2cwcphSmzgi,Street Academics,Loop,Pambaram,45,228379,False,0.823,0.578,10,-8.186,0,0.0476,0.23,2.56e-05,0.0661,0.567,90.021,4,malay
+71188,4vvCo9Lxak9UqHVOyFmjFT,Rob Zombie,Pumpkin Patch Hits,Living Dead Girl,0,201400,False,0.518,0.948,6,-5.579,0,0.0676,0.00512,0.0996,0.228,0.548,103.025,4,metal
+84832,4vaVOrCyqWKDosCS3Qr3mr,Batmobile,Bail set at $6M,Shoot shoot,26,204600,False,0.644,0.792,10,-10.694,0,0.0445,0.0062,0.000619,0.316,0.603,99.296,4,psych-rock
+70704,11p3Oa6Rl0GOvkPBmOIC4b,No Party For Cao Dong,醜奴兒,情歌,45,256733,False,0.433,0.337,2,-9.992,1,0.0512,0.0226,0.00212,0.112,0.208,133.564,4,mandopop
+59235,6rEGltJIWWuugd5roDe4GQ,Najand,The November Revolution,Afaghe Ghoroob,0,42431,False,0.0907,0.953,8,-5.258,1,0.145,0.346,0.864,0.158,0.0337,163.062,4,iranian
+108238,5tYlnkguNNQmVrsHiXT9Bx,Olavi Virta,Olavi Virta,Vihreät niityt - Green Fields,25,178653,False,0.329,0.126,10,-14.32,0,0.0352,0.954,1.11e-05,0.108,0.176,65.454,4,tango
+98506,0OAnOHYJxsMtMTZ6vf14xh,Alan Menken,Tangled,"Waiting for the Lights - From ""Tangled""/Score",49,167693,False,0.182,0.115,4,-16.315,1,0.0376,0.935,0.82,0.494,0.0486,143.274,4,show-tunes
+34285,4N5s8lPTsjI9EGP7K4SXzB,George Ezra,Gold Rush Kid,Green Green Grass,75,167613,False,0.685,0.738,8,-4.413,1,0.0595,0.0695,0.0,0.128,0.8,112.972,4,folk
+31515,1louJpMmzEicAn7lzDalPW,Cheat Codes;Demi Lovato,No Promises (feat. Demi Lovato),No Promises (feat. Demi Lovato),67,223503,False,0.741,0.667,10,-5.445,1,0.134,0.0575,0.0,0.106,0.595,112.956,4,electro
+50331,7pvMOx4cYIamyNeYLVhTWS,Tren Loco,Venas De Acero,Venas De Acero,25,362520,False,0.534,0.949,4,-3.948,1,0.0665,0.00102,0.000177,0.537,0.334,114.988,4,heavy-metal
+51832,7G14nXWL7rfDe4bRRENIFt,Lizzo,All That Really Matters - Just Hits,2 Be Loved (Am I Ready),5,187107,False,0.721,0.769,7,-4.111,1,0.105,0.0922,0.0,0.0817,0.915,155.932,4,hip-hop
+78626,6aqKYlxTgM0oqHYgmbftdB,Fäaschtbänkler,Partyplanet,Jetzt und hier,27,203733,False,0.69,0.464,0,-5.379,1,0.0388,0.0102,0.0,0.315,0.457,125.967,4,party
+33335,6T7MAQCekVb3UnCykjX3BP,My Chemical Romance,The Black Parade,Disenchanted,65,295000,False,0.343,0.692,2,-3.926,1,0.0355,0.00218,0.0,0.112,0.153,174.07,4,emo
+15380,3r9eGg4SVPbhtiPTA9UkmK,keshi,always,us,63,248010,False,0.394,0.282,8,-9.873,1,0.0367,0.928,0.0,0.342,0.296,118.317,4,chill
+15523,0XCm6GKaDufW9S1LPNOUnI,The BREED,Sunday Vibe,Sunday Vibe,57,100038,False,0.67,0.456,5,-10.751,0,0.0673,0.279,0.895,0.0984,0.589,80.974,4,chill
+31781,4BIuY0oEopXizyP3WvkNrT,Valley,Last Birthday,Oh shit…are we in love?,65,155384,True,0.697,0.515,6,-6.335,1,0.0502,0.0576,1.81e-06,0.294,0.37,95.086,4,electro
+40156,6URLR9SwPALBhLIURttw7v,Kemuel,Filhos Acústico,Me Lembro - Acústico,44,298481,False,0.452,0.299,7,-11.7,1,0.0407,0.794,0.0,0.046,0.233,78.769,4,gospel
+2634,3tB9hk5uxd7P1vZjpjzmLX,Tan Bionica,Destinologia,Música,47,325240,False,0.592,0.882,7,-4.378,1,0.0283,0.0175,0.00037,0.24,0.535,119.959,4,alt-rock
+37940,5J7fw04ZUbiK1Q6jDHftKf,Dj Wesley Gonzaga;MC Fahah;MC Saci;Mc Rodrigo CN,Faz no Vinte e Dois o Que Não Fez no Vinte e Um,Faz no Vinte e Dois o Que Não Fez no Vinte e Um,42,161587,True,0.803,0.721,0,-3.051,1,0.34,0.66,1.02e-06,0.328,0.682,86.571,5,funk
+107417,7kkCeSn72SUL8H3cOOAcXK,Tove Styrke,Så mycket bättre 2020 - Tolkningarna,Fyll upp mitt glas nu,28,184687,False,0.327,0.503,7,-7.627,1,0.0323,0.639,3.72e-05,0.135,0.262,109.831,4,synth-pop
+96178,6iCMs0adidMqmXJTIxxJkU,Belchior,Belchior,Todo sujo de batom,43,258680,False,0.411,0.687,2,-5.804,1,0.0518,0.453,0.0,0.142,0.501,104.018,4,samba
+82837,6vAxSw0WOTvzZ7Bzilnscq,Teenage Bottlerocket,Total,Fall For Me,22,182026,False,0.308,0.971,7,-5.003,1,0.156,0.0318,1.18e-06,0.424,0.506,178.337,4,power-pop
+23315,3XTWrhdYlqXlWgbnS7FfRi,Purple Disco Machine,Soulmatic,Body Funk,58,256598,False,0.837,0.88,7,-6.301,1,0.0441,0.00233,0.352,0.0447,0.742,121.996,4,deep-house
+105523,0rNoP4LhYjNIjePcKISLyH,Beat Oven,Baptastic,Call Me,10,101153,False,0.649,0.317,8,-12.538,0,0.11,0.157,0.372,0.0835,0.523,78.089,4,study
+112321,2Jqu87GbopSiPP3v9DR5j6,Nova Norda,Paralel Evrende Dünya Tarihi,Yüreğim Ellerinde,41,209141,False,0.604,0.375,1,-10.925,0,0.0312,0.028,0.0178,0.332,0.0502,119.86,4,turkish
+43998,2ov8t0EcuYGNeKlpZotKit,Purples,Puro e Simples,"Imenso, Incondicional",22,247040,False,0.332,0.74,10,-4.992,1,0.0333,0.72,0.0,0.13,0.553,109.845,5,groove
+76904,7yNvhnnFM1Q5RbPyT5HNDE,Il Volo,Il Volo (International Version),Smile,19,287000,False,0.188,0.28,10,-9.127,0,0.033,0.919,0.00019,0.0971,0.0929,85.193,4,opera
+26157,7zsw78LtXUD7JfEwH64HK2,Pat Carroll;Disney,The Little Mermaid Special Edition,Poor Unfortunate Souls,63,291693,False,0.384,0.18,0,-17.279,1,0.101,0.77,0.0,0.367,0.368,73.603,4,disney
+79737,2JFbKZZLVUSEwCOT2npKs5,BigRicePiano,Memories in a Box,The Scent of Rain,46,228529,False,0.472,0.143,8,-25.115,1,0.0655,0.896,0.0712,0.0705,0.444,115.878,4,piano
+6846,0z4W9IFRPeiJfcuc7nmFU0,Månegarm;Lea Grawsiö Lindström,En snara av guld (feat. Lea Grawsiö Lindström),En snara av guld (feat. Lea Grawsiö Lindström),17,335120,False,0.441,0.776,2,-6.227,0,0.0338,0.00251,0.00016,0.114,0.169,75.023,4,black-metal
+98008,1ERshJBUZysordGDZr5B3t,Auli'i Cravalho,Moana (Original Motion Picture Soundtrack/Deluxe Edition),How Far I'll Go,49,163386,False,0.571,0.307,1,-10.958,0,0.0499,0.649,0.0,0.178,0.108,83.72,4,show-tunes
+27392,2XCda1bYRSN9CBds60gLbu,M-Beat,Knowledge,Style,19,214173,False,0.762,0.811,11,-10.256,0,0.166,0.129,0.0266,0.211,0.605,164.958,4,drum-and-bass
+90514,4TnE3U1ZKmbhhbK13t1HPO,Los Crazy Boys,Los Exitos de Oro de Los Crazy Boy's,Leroy,32,146390,False,0.464,0.443,0,-14.555,1,0.147,0.887,7.95e-06,0.091,0.689,202.31,4,rock-n-roll
+25792,16XGK8W1Dp95ehc6uWOfrS,Top Girls,Było minęło,Było minęło,29,208619,False,0.753,0.908,11,-5.254,0,0.1,0.106,0.0,0.15,0.927,144.987,4,disco
+98885,1NDlF8jkp3h4r8BeJI8nkM,Spotlight Musicals;Sabrina Weckerlin;Dennis Martin,Die Päpstin - Das Musical,"Wer Bin Ich, Gott?",21,274625,False,0.339,0.344,10,-9.594,0,0.0336,0.843,7.99e-05,0.0691,0.0407,81.328,4,show-tunes
+26474,2A50GDZY4zUrMMoqY53dP7,Antti Paakkonen,Aladdin (Alkuperäinen Suomalainen Soundtrack),Arabian yöt,22,83760,False,0.386,0.324,9,-11.742,0,0.0425,0.778,2.74e-06,0.117,0.304,128.493,4,disney
+107870,471HBY6mSxMFN6seK0GumP,Kajagoogoo,White Feathers,Too Shy - Midnight Mix,23,345106,False,0.699,0.542,11,-11.185,0,0.0596,0.0948,0.00167,0.0567,0.675,107.308,4,synth-pop
+56823,0z29wv0x2IXrpWxNgICET7,Orla Gartland,Why Am I Like This?,Why Am I Like This?,65,212713,False,0.63,0.423,2,-7.705,1,0.0318,0.507,2.24e-06,0.219,0.319,90.019,4,indie-pop
+85159,4QlzkaRHtU8gAdwqjWmO8n,The Cure,Wish,Friday I'm In Love,77,215160,False,0.526,0.763,0,-12.663,0,0.0341,0.00126,6.75e-05,0.359,0.514,136.205,4,punk-rock
+113822,2Z0A7W013G7P0byg4GNtse,Passion;Melodie Malone,Worthy Of Your Name (Live),Holy Ground - Live,49,328973,False,0.279,0.664,0,-5.613,0,0.0389,0.0152,0.0,0.11,0.0527,144.168,4,world-music
+39046,5mwJeX3MET7i33fC0rXsHy,Johann Sebastian Bach;Albrecht Mayer;Rainer Kussmaul;Berliner Barock Solisten,Classical Christmas,"Concerto for 2 Harpsichords, Strings & Continuo in C Minor, BWV 1060 - Reconstruction For Oboe, Violin, Strings & Continuo: II. Adagio",0,311786,False,0.164,0.167,0,-17.032,0,0.044,0.594,0.368,0.224,0.154,87.069,3,german
+72167,2HB0RLSCaKALpRHFw7PcOy,Dead by April,Me,Me,54,201938,True,0.601,0.767,11,-6.374,0,0.0316,0.000231,0.953,0.388,0.486,113.519,4,metalcore
+3469,2ZUyxzeqj11CBJwZbnYgb8,Neon Trees,Rock Workout 2023,Everybody Talks,1,177280,False,0.474,0.916,8,-3.93,1,0.0624,0.00504,0.0,0.325,0.745,154.948,4,alternative
+13660,7pPhKV991VkEc2oGCV7eSD,Roy Davis Jr.,Michael,Michael - Love From San Francisco Dub,32,342800,False,0.879,0.703,3,-9.379,1,0.0387,0.00318,0.0244,0.0563,0.967,125.006,4,chicago-house
+40037,3lo3fpR0BO8pe2z5UhbcZw,Randy Travis,Happy Country Christmas,Meet Me under the Mistletoe,0,163320,False,0.626,0.422,9,-13.618,1,0.0492,0.246,0.0,0.342,0.661,151.466,4,gospel
+2566,4to8RSl1qZa7q3X8z4nOk3,Charlie Brown Jr.,De 1997 A 2007,Pontes Indestrutíveis,48,209084,False,0.729,0.711,7,-8.04,1,0.119,0.248,0.0,0.198,0.808,159.019,4,alt-rock
+37547,6DaHEkkaHiAhRZVEFZOMJ8,P.O.D.,Metal,Alive - Chris Lord-Alge Mix,0,205026,False,0.421,0.95,10,-3.985,1,0.0769,1.21e-05,0.000217,0.314,0.553,80.919,4,funk
+30007,6N5WkgPIDoTdbCXyyIIKAv,Zaeden,tere bina,tere bina,68,157245,False,0.889,0.341,7,-7.909,1,0.0424,0.117,3.7e-06,0.0734,0.942,118.003,4,edm
+112193,5IArBzYZe6lQQpUwhhP1Nw,Tan Taşçı,Söz & Müzik: Tan Taşçı (Live),Ziyan & Doğum Günü - Live,44,261678,False,0.577,0.516,2,-8.573,0,0.0451,0.796,0.0,0.956,0.443,139.903,4,turkish
+51200,0VgkVdmE4gld66l8iyGjgx,Future,FUTURE,Mask Off,83,204600,True,0.833,0.434,2,-8.795,1,0.431,0.0102,0.0219,0.165,0.281,150.062,4,hip-hop
+110045,5odOSnLe89YWZ198e9SJ8O,Tiësto;Charli XCX,Your Perfect Soundtrack,Hot in It,0,129817,False,0.748,0.841,7,-5.08,1,0.177,0.00445,1.33e-06,0.0413,0.717,123.045,4,trance
+43672,4bpI7WOnEjXDAnZtyvaX5A,Five Finger Death Punch,"The Wrong Side Of Heaven And The Righteous Side Of Hell, Volume 2",Cradle to the Grave,56,198067,True,0.516,0.989,4,-3.776,0,0.144,5.96e-05,0.0,0.12,0.134,95.013,4,groove
+54360,358JzXANgj0LSRMbmPkoJZ,Ochre,Isolette,Paper Unicorn,11,164288,False,0.436,0.383,2,-14.495,0,0.0279,0.114,0.953,0.0978,0.0495,98.019,3,idm
+29118,0Vc3nfRMdvY5iX6AHVWSMN,ILLENIUM;Liam O'Donnell;T-Mass;LZRD,Ashes (Remixes),It's All on U - T-Mass & LZRD Remix,53,204778,False,0.536,0.784,7,-4.139,0,0.0485,0.039,3.89e-05,0.0691,0.41,154.924,4,dubstep
+99341,5nQqnfHX5cr2FsGszRtTpr,Tom Petty and the Heartbreakers,Christmas Best Hits 2022,Christmas All Over Again,0,253626,False,0.44,0.838,9,-6.196,1,0.0423,0.0956,0.0,0.473,0.619,138.908,4,singer-songwriter
+54232,4IJDuya7juemZJatB3HPnX,Melorman,After Noon,Dorieus,12,246014,False,0.138,0.315,0,-18.088,1,0.0362,0.829,0.877,0.163,0.0377,87.921,4,idm
+75241,0zcEFOW4UllwSKslaU1Xq5,Andreas Vollenweider;Walter Keiser;Pedro Haldemann;Jon Otis,"Behind the Gardens, Behind the Wall, Under the Tree...",Lion and Sheep,26,174556,False,0.731,0.726,1,-6.629,1,0.033,0.824,0.69,0.23,0.63,138.619,1,new-age
+102688,3ZiQhpxFm0a0enRUkeeTfl,Ane Brun,JULPYNTA,The First Day Of Christmas,0,189109,False,0.374,0.203,10,-12.595,1,0.0331,0.895,0.000479,0.263,0.32,134.146,3,songwriter
+33853,4U2DdHWTG2c78i05CIuLAK,Anxiety Attacks!;93FEETOFSMOKE,TIRED,TIRED,48,161342,False,0.707,0.861,9,-5.653,1,0.178,0.0762,0.0,0.324,0.7,110.084,4,emo
+31244,4F1kPmFSwgGjzVTplcCb5c,Alec Benjamin,Give You Love - Cozy Hits,Devil Doesn't Bargain,0,163613,False,0.448,0.606,3,-4.565,1,0.0609,0.577,0.0,0.217,0.483,121.15,4,electro
+57112,6SWsSQnuTOyE6DOJG7Zdi4,Suzonn,Sun Lo Na (Raw),Sun Lo Na (Raw),55,174466,False,0.856,0.178,1,-15.241,1,0.0464,0.748,0.00593,0.0937,0.632,130.089,3,indie
+35483,48sjo5ChT1uh1X6VenkW2B,Forró Boys,"Só Muleque Doido (Xote, Forró e Pizadinha Swingada) [O Barrulho é Esse]",Amor Virtu@l,41,269871,False,0.448,0.932,5,-2.615,1,0.0339,0.25,0.000341,0.196,0.85,185.99,4,forro
+110696,3NqigSf4ZhHqRDyT1kTVAc,Deny,Invencible,Invencible,31,255000,False,0.362,0.948,2,-2.898,0,0.0459,3.17e-05,6.18e-05,0.348,0.304,155.955,4,trance
+36296,5aqwjTskgGmb4V5DhAJAQ0,Shaka Ponk,Apelogies,My Name Is Stain,37,211040,False,0.796,0.839,9,-4.956,0,0.0458,0.00398,0.000274,0.26,0.76,109.0,4,french
+20181,5Cky3IlmZSiKU9wZWMRpjk,Lady Gaga;Colby O'Donis,De ese gran pop de los 00's,Just Dance,0,244055,False,0.813,0.74,1,-4.668,0,0.0327,0.0318,1.43e-05,0.166,0.699,118.976,4,dance
+3183,5LoDOM7j5uQp30assYbt9m,GAYLE,Your Perfect Soundtrack,indieedgycool,0,146769,True,0.728,0.773,11,-6.253,0,0.0764,0.0364,0.0,0.235,0.547,98.011,4,alternative
+79095,5pFKe37vrYun2WzsRD5PeO,Keane,De ese gran pop de los 00's,Everybody's Changing,0,216000,False,0.514,0.85,0,-3.534,1,0.0288,0.00142,0.000297,0.0984,0.437,94.018,4,piano
+107509,0yNttAVwMr39qyODHNIkrY,Rick Astley,Whenever You Need Somebody (Deluxe Edition - 2022 Remaster),Never Gonna Give You Up (2022 - Remaster),14,213560,False,0.738,0.976,8,-7.105,1,0.0421,0.0615,1.78e-05,0.17,0.898,113.436,4,synth-pop
+24150,7N3FfUFMud1rjI6Vgw71mm,Derrick May,Innovator (Mayday),Strings of Life,45,362946,False,0.714,0.878,2,-6.209,1,0.065,0.153,0.811,0.0871,0.509,128.103,4,detroit-techno
+95884,4KbI6ylMhH0e18mKoRUTSO,Porfi Baloa,Punto Y Seguimos,Sera O No Sera,27,235180,False,0.615,0.822,11,-2.451,0,0.0514,0.411,0.0,0.276,0.755,91.589,4,salsa
+105972,5TQuz8e5Jzjo4MR2y6pBtz,"Sarah, the Illstrumentalist",Chasing The Now,Driving Down Silk Road,15,165268,False,0.671,0.672,1,-14.14,0,0.0443,0.379,0.895,0.108,0.14,166.97,4,study
+52755,2kZDfMUJYaA64FvAVc7mZ6,Winifred Atwell,Ragtime Lady,Five Finger Boogie,11,129645,False,0.484,0.647,7,-13.536,0,0.0383,0.777,0.91,0.0544,0.961,117.952,4,honky-tonk
+43712,6FANeHrcPH8cDFUgty6jDS,M-22;Lorne,Think About Us (90's Club Mix),Think About Us - 90's Club Mix,56,194904,False,0.649,0.877,1,-5.983,1,0.0589,0.000633,0.0634,0.335,0.296,119.991,4,groove
+48324,1slEC1v1jCteZtPpkXFj5j,For Revenge,Auristella,Sendu,35,231843,False,0.496,0.876,3,-2.982,0,0.0414,7.62e-05,0.363,0.283,0.351,140.022,4,hardcore
+45589,0PylM0kAR7VJTIcKzLhA2N,Pat Metheny;Anna Maria Jopek,Upojenie,CichyZapada Zmrok (Here Comes the Silent Dusk),24,206173,False,0.358,0.179,11,-12.538,0,0.0341,0.862,0.00239,0.122,0.106,89.225,3,guitar
+8415,3cg0dJfrQB66Qf2YthPb6G,B.B. King;Tracy Chapman,Deuces Wild,The Thrill Is Gone,64,301133,False,0.692,0.493,9,-9.662,0,0.0325,0.0934,0.00166,0.128,0.28,86.644,4,blues
+73630,5nqvTmSm0tQmRndmB4Dn1t,Christian Löffler,A Forest,Pale Skin,44,230991,False,0.54,0.354,1,-14.947,1,0.0347,0.103,0.956,0.407,0.221,104.934,4,minimal-techno
+43356,3fvsxmytTns1ApIWBqfANZ,Jess Bays;Poppy Baskcomb,Temptation (feat. Poppy Baskcomb),Temptation (feat. Poppy Baskcomb),63,172197,False,0.744,0.703,3,-8.111,0,0.048,0.0195,0.00449,0.141,0.819,125.023,3,groove
+107645,2hSa42fxaTbDBueocEDZeF,Lloyd Cole and the Commotions,Rattlesnakes,Down On Mission Street,26,225466,False,0.577,0.661,2,-10.538,1,0.038,0.115,0.0142,0.161,0.346,125.489,4,synth-pop
+107229,5lwQGZYF4BXOzFtXc5zk8q,Tears For Fears;Dave Bascombe,Songs From The Big Chair (Deluxe),"Head Over Heels - Dave Bascombe 7"" N.Mix",68,257315,False,0.623,0.739,7,-8.116,1,0.0244,0.338,1.88e-05,0.109,0.642,95.007,4,synth-pop
+112214,24WxherbUpdXB1lUTRsqmJ,Ais Ezhel;Red;Emrah Karakuyu;Keişan;Anıl Piyancı;Nomad,Sekiz,Sekiz 2,44,278453,False,0.821,0.839,2,-4.723,1,0.22,0.272,0.0,0.306,0.285,101.118,4,turkish
+84582,71LsKf3xISiOlY1mj7FFPP,The Beatles,The Beatles (Remastered),Happiness Is A Warm Gun - Remastered 2009,58,164546,False,0.431,0.54,9,-9.6,0,0.0589,0.523,1.34e-06,0.169,0.44,139.288,4,psych-rock
+75569,3gSxcT6KunmOcarXllmKMs,Catherine Marie Charlton,River Dawn: Piano Meditations,"River Dawn, Part 8",22,263000,False,0.321,0.03,3,-32.328,1,0.0454,0.988,0.877,0.111,0.116,169.449,4,new-age
+9149,2RTePbeArmBjQ4ZBZh0U1U,Gabriel Brito,Aprender Com a Vida,Aprender Com a Vida,49,258044,False,0.424,0.248,9,-9.764,1,0.0295,0.891,0.0,0.127,0.318,130.153,3,brazil
+89179,16xB3vOZZwhq0TCnuOqfEh,Anuel AA;KAROL G,Frescura y Perreo,Secreto,2,258799,False,0.807,0.803,11,-4.156,1,0.126,0.6,0.0085,0.136,0.706,91.982,4,reggaeton
+8392,6DsIkdx9T11UFbQHeoRbrn,The Changcuters,Mencoba Sukses Kembali,Pria Idaman Wanita,45,219866,False,0.637,0.918,9,-5.073,1,0.0711,0.062,0.0097,0.177,0.517,115.839,4,blues
+7066,1yK88SixT2gcar84jRqhtL,The Del McCoury Band,The Cold Hard Facts,Blackjack County Chains,30,206066,False,0.579,0.246,0,-11.706,0,0.0315,0.81,6.61e-05,0.117,0.607,138.742,4,bluegrass
+37065,2wGd1xVvI38RqbzhlzswFC,Stevie Wonder,Rockin' Around The Christmas Tree 2022,The Little Drummer Boy,0,185453,False,0.523,0.448,2,-13.53,1,0.0593,0.442,0.0,0.111,0.351,134.511,4,funk
+12979,1PKBW5ZFi8acWzQu4Fcw1g,Chilam;Myolie Wu,Loveholic,一刀了斷,18,240000,False,0.535,0.507,7,-6.544,1,0.0321,0.649,0.0,0.265,0.279,136.031,4,cantopop
+23068,79OUttYM7WQUzEtsugTwEX,Ilkan Gunuc;Emrah Turken,Polkka,Polkka,60,136320,False,0.725,0.738,6,-8.383,0,0.132,0.157,0.513,0.348,0.294,125.097,4,deep-house
+110520,6c8dy6EKmAADEYX0CJNU2S,Mandragora;Special M,Triple M,Cosmic Calendar - Original Mix,36,398666,False,0.458,0.695,1,-8.53,1,0.0631,0.0815,0.612,0.0968,0.13,102.003,3,trance
+55175,4e9dIemIXO8Tzg0k4aWujk,Pritam;Arijit Singh;Nikhita Gandhi,"Raabta (Title Track) [From ""Raabta""]","Raabta (Title Track) [From ""Raabta""]",59,297158,False,0.636,0.701,5,-6.825,1,0.0363,0.414,0.0,0.106,0.352,113.886,4,indian
+23731,0Dy1Q2uUKII4asOHvexBn9,Ömer Balık,THE Arrival,All With Love,45,204042,False,0.756,0.462,7,-8.584,0,0.0292,0.175,0.844,0.0987,0.278,104.993,4,deep-house
+65912,3Mz7i60GsWWLRyDeAIuCZA,SURAN,"Strong Woman Do Bong Soon, Pt. 2 (Original Television Soundtrack)",Heartbeat,55,232653,False,0.679,0.541,7,-5.132,1,0.0332,0.662,0.0,0.338,0.28,111.784,4,k-pop
+63571,6j7fAQYYonplKDnoCFscy6,Mr.Children,口笛,口笛,35,348733,False,0.578,0.725,2,-5.6,1,0.0232,0.00698,0.000219,0.24,0.479,96.903,4,j-rock
+8628,79nJj5dMyTsUzKvN5jUXsJ,Ray Charles,"Modern Sounds in Country and Western Music, Vols 1 & 2",I Can't Stop Loving You,63,256120,False,0.31,0.279,5,-13.552,1,0.0308,0.815,0.0,0.318,0.377,79.397,3,blues
+31605,5Q5TNh4wr6CPoXKrI2H6gx,Lucky Luke;Emie,Drüg,Drüg,57,219260,False,0.685,0.496,0,-8.382,0,0.238,0.314,0.804,0.138,0.0569,124.987,4,electro
+104001,0hjpo40L9XPirSdaJZOGB2,Lola Indigo;Maria Becerra,Bájale como 7500,DISCOTEKA,2,174801,False,0.795,0.854,0,-5.462,1,0.0444,0.162,1.21e-06,0.0923,0.549,105.992,4,spanish
+90503,1Uxk2dxmATlKH5quLX2iFG,Elvis Presley,NBC-TV Special (Live),If I Can Dream - Live from the '68 Comeback Special,65,200057,False,0.346,0.62,7,-9.247,1,0.0432,0.0822,0.00393,0.599,0.391,93.932,3,rock-n-roll
+106546,3WgYT8ir5CHSLkZ1y6OYVZ,Stiftelsen,Ljungaverk,Härifrån,38,114226,False,0.625,0.862,0,-4.886,1,0.0323,0.0748,2.43e-06,0.235,0.906,96.011,4,swedish
+597,02FzDPhxAoCZp6Fz4GzMmL,Days N Daze,Show Me the Blueprints.,Goodbye Lulu Pt.2,30,381910,False,0.389,0.864,9,-3.218,1,0.117,0.0362,6.31e-06,0.193,0.548,98.11,3,acoustic
+52234,53CIfi8vVQzocjkMyuVTES,Hank Williams,The Ultimate Collection,I'm So Lonesome I Could Cry - Single Version,16,167093,False,0.675,0.21,4,-13.062,1,0.029,0.862,0.00136,0.14,0.618,111.077,3,honky-tonk
+4673,0oN921mKYPOVYhKceZofrs,Abel Korzeniowski,Penny Dreadful: Seasons 2 & 3 (Music From The Showtime Original Series),Ghost Waltz,51,170893,False,0.148,0.25,7,-15.961,1,0.0334,0.906,0.775,0.12,0.162,171.567,3,ambient
+62944,6Bs7CYLm10SUlJNqTSy8hc,Jack Jones,Classic Christmas Music 2022,Do You Hear What I Hear?,0,179066,False,0.304,0.34,3,-12.157,1,0.0298,0.88,4e-05,0.223,0.308,96.632,4,j-pop
+34721,4iVVU8DyQvOVsKafv3KWIF,Tom Walker,What a Time To Be Alive,Leave a Light On,66,185863,False,0.585,0.625,5,-5.94,1,0.109,0.0146,1.8e-06,0.131,0.28,68.68,4,folk
+58822,7lX6at1uA6gF2fhwVFnO17,And One,Bodypop 1 1/2,Only You,22,209693,False,0.688,0.876,8,-6.375,1,0.027,0.355,0.0119,0.968,0.961,105.056,4,industrial
+73869,7n0SF5xMsjiMlWgWPMcihb,Mihalis Safras,Ye,Ye,17,380946,False,0.806,0.965,1,-4.826,1,0.062,0.00593,0.836,0.0627,0.837,126.007,4,minimal-techno
+22695,3jYMAtv2dEi8V4sIh8h1W2,Blood Incantation,Starspawn,"Hidden Species (Vitrification of Blood, Pt. 2)",22,417720,False,0.254,0.836,1,-9.412,1,0.0529,2.71e-05,0.899,0.328,0.163,144.368,3,death-metal
+38518,5FFupEPRmnUdQi6SexMtKv,Pandamic,Scumbag,Broke,28,138650,True,0.482,0.894,2,-4.361,1,0.174,0.00111,2.07e-05,0.285,0.516,185.129,4,garage
+41888,09H6mPuaTuvuloAJCEKvgA,Killing Joke,What's This For . . . !,Follow The Leaders - 2005 Digital Remaster,23,337640,False,0.474,0.756,9,-11.393,1,0.0501,1.18e-05,0.301,0.0598,0.696,146.767,4,goth
+78418,79S5ewZqA6fX7PIPeuhMdY,Mia Julia;Ikke Hüftgold,Geile Zeit,Wir sind Mallorca,30,189986,False,0.608,0.962,5,-2.414,1,0.101,0.0306,0.0,0.249,0.427,140.056,4,party
+18338,243EWPmRIKTyEhfiqRe6J1,Kyle Kinane,Death of the Party,Writing on the Wall,23,417213,True,0.63,0.552,8,-6.563,0,0.911,0.841,0.0,0.656,0.635,75.221,4,comedy
+78615,2IHTPzWvCxfYdLzdWofJYp,Michael Wendler,The Very Best Of,Nina,26,232653,False,0.757,0.864,0,-5.678,1,0.0441,0.116,0.00073,0.259,0.726,128.063,4,party
+58847,1jSlf3IukojdO2tPbLU6Wd,VNV Nation,Transnational,If I Was,21,326760,False,0.558,0.823,9,-6.645,1,0.0283,0.00163,0.763,0.108,0.652,116.01,4,industrial
+97424,3m61Zd7H594g7hyC3WiWPI,Milionário & José Rico,Decida,Decida,47,254786,False,0.417,0.559,2,-6.008,1,0.0384,0.619,0.0,0.24,0.601,159.294,3,sertanejo
+3649,2XzziOT8OUGrDnnveRpxwI,Los Prisioneros,Fiesta temática 80s,Muevan Las Industrias,0,248893,False,0.686,0.604,11,-14.24,0,0.037,0.12,0.496,0.0907,0.553,152.474,4,alternative
+102733,5I8uxn5rQ90r6ZiXzRx0l9,Madeline The Person,All That Really Matters - Just Hits,MEAN!,0,143957,False,0.56,0.436,7,-8.761,1,0.491,0.918,0.0,0.093,0.402,117.907,4,songwriter
+81151,70MVLulHguwdhGo7100hsU,Azaan Sami Khan,Ik Lamha,Ik Lamha,70,258857,False,0.581,0.557,5,-7.557,0,0.0466,0.671,0.0,0.107,0.333,140.047,4,pop
+22581,1B5YsfY3azhY2WBsyK0NgC,Upon A Burning Body,The World Is My Enemy Now,I've Earned My Time,23,187733,False,0.459,0.995,7,-2.107,0,0.131,0.000123,0.0,0.183,0.29,127.343,4,death-metal
+20061,6IVJu4WfDBGvzTnutmc9Py,Bruno Mars;Anderson .Paak;Silk Sonic,Slow Down Soul,Love's Train,5,307014,False,0.71,0.625,6,-9.008,0,0.0295,0.029,1.1e-05,0.108,0.784,140.994,4,dance
+87230,4IMY53WTwPCK0RiXcpzAXb,The Platters,Classic Christmas Music 2022,Christmas Time,0,124013,False,0.299,0.377,0,-7.425,1,0.0283,0.859,0.0,0.116,0.378,69.272,4,r-n-b
+63716,1w2yONa3yfqAHyY5tqFosU,Superfly,Superfly,Hi-Five,33,239186,False,0.544,0.864,8,-2.104,1,0.0412,0.00163,3.79e-05,0.216,0.694,127.975,4,j-rock
+33781,6jZp2rNTYVlKwt20aMIcot,ONE OK ROCK,Save Yourself,Save Yourself,59,197995,False,0.503,0.849,5,-2.709,1,0.0615,0.00428,0.0,0.0667,0.762,165.096,4,emo
+92221,5dg4ZDlBtLr3b91LS0ynip,Eikichi Yazawa,LIVE DECADE 1990-1999 (50th Anniversary Remastered),"アイ・ラヴ・ユー,OK - Live at 日本武道館'95 - Remastered 2022",36,284120,False,0.649,0.741,9,-8.161,1,0.0397,0.0263,0.000146,0.941,0.5,113.946,3,rockabilly
+30928,6eXFl418w8hsxKcLgv1jwJ,Diplo;Jonas Brothers,Diplo Presents Thomas Wesley Chapter 1: Snake Oil,Lonely (with Jonas Brothers),64,139809,False,0.739,0.717,1,-5.123,1,0.0565,0.0611,0.0,0.206,0.529,98.047,4,edm
+45912,4DGWTOEjcEgjx0d890nmli,Felipe Moreno;Nancy Manchego;Anita Fajardo,Mix Chimaychis (Cruz de Madera / Preso Infiel),Mix Chimaychis (Cruz de Madera / Preso Infiel),20,366409,False,0.607,0.415,0,-8.233,0,0.0507,0.94,0.0128,0.0945,0.223,93.083,4,guitar
+21126,4wuxPIv6GsVihSQJqsJOyd,Yxng Bane,New Rap Icons,Needed Time,0,196184,False,0.767,0.499,11,-7.819,0,0.132,0.197,2.65e-06,0.194,0.609,104.058,4,dancehall
+40408,7djOFQprGO89J8o6OTFEzf,Gabriela Gomes,O Bom Pastor,O Bom Pastor,42,323850,False,0.427,0.521,4,-5.972,1,0.0346,0.115,0.0,0.144,0.137,141.781,4,gospel
+94441,2Yj1sRA7UENRp7p6tt8E1k,Powfu;sadeyes,Letter's You Never Received,Break Ups Suck Ass,51,164500,True,0.605,0.327,6,-7.659,1,0.037,0.866,0.0,0.125,0.608,179.839,4,sad
+83856,2qXvtfBUJiCGuWVGAqtWcP,R3HAB;Mike Williams;GATTÜSO,Lullaby (GATTÜSO Remix),Lullaby (GATTÜSO Remix),26,222187,False,0.494,0.639,1,-6.276,0,0.0324,0.00544,0.0,0.143,0.235,127.997,4,progressive-house
+73576,1C64MJBqmR3kl32px5BX3r,Maceo Plex;Faithless,Insomnia 2021,Insomnia 2021 - Epic Mix,42,465865,False,0.719,0.948,9,-5.591,1,0.0613,0.0024,0.226,0.0875,0.19,126.001,4,minimal-techno
+108916,2aBJNKY0umy77Xs8rrCH7N,Juan D'Arienzo y su Orquesta Típica,Bien Pulenta,El Simpatico,16,154053,False,0.649,0.499,0,-7.288,0,0.0471,0.896,0.635,0.119,0.722,133.125,4,tango
+2278,7jeTJ7399PqgZvyfW1LrvK,Smash Mouth,Hits Pop Rock 90's,All Star,1,200373,False,0.731,0.867,11,-5.881,1,0.032,0.0394,0.0,0.0861,0.776,104.02,4,alt-rock
+62955,3Gj9gaVfc3HHyqcIFaSa70,Yuuri,インフィニティ,インフィニティ,54,245853,False,0.555,0.66,2,-5.193,1,0.0531,0.228,0.0,0.215,0.786,177.999,4,j-pop
+2163,2YDI2Irzquyw8H8ztLC2ql,Counting Crows,Rock n Roll Christmas,A Long December,0,297293,False,0.403,0.59,5,-5.941,1,0.0284,0.508,0.00548,0.272,0.393,141.649,4,alt-rock
+49547,0r4uUHrWaWegN3DrGFZBw9,Zanger Kafke,De Kroeg,De Kroeg,22,180857,False,0.818,0.824,8,-4.812,1,0.348,0.00927,0.0,0.187,0.614,153.908,4,hardstyle
+110907,6YYlDwGwQvWIePrUk42Pxi,Tiësto;Hardwell;Matthew Koma,A Town Called Paradise,Written In Reverse,43,268267,False,0.473,0.765,1,-3.427,0,0.048,0.00446,1.53e-06,0.072,0.271,129.989,4,trance
+86722,5YBdBacQGdnh3RXnHM9khq,SUPERIOTS,Kita Bukan Mereka,Aku Yang Malang 1,38,239498,False,0.698,0.789,7,-6.026,1,0.0298,0.00625,0.000732,0.163,0.844,124.001,4,punk
+11027,54S8gAjWou3sGde0vU4DxY,Paolo Nutini,Session Acoustique,Last Request,2,220413,True,0.604,0.704,5,-6.564,1,0.0477,0.241,0.0,0.137,0.399,80.93,4,british
+78004,0w8orSWhT98lqyDvRZiyck,DJ Ötzi;Marc Pircher,Karneval 2022 100%,7 Sünden - Party Mix,0,239053,False,0.635,0.996,7,-3.107,1,0.069,0.0879,0.0,0.158,0.67,130.033,4,party
+4027,7nbAMKGkPMjc4EuNNsjXqZ,Cigarettes After Sex,Neon Moon,Neon Moon,63,225767,False,0.269,0.489,4,-11.099,1,0.0303,0.0972,0.0935,0.102,0.277,180.247,4,ambient
+85421,53xKlevoXT2OIdDQx3KDl1,? & The Mysterians,Don't Break This Heart Of Mine,96 Tears,40,176866,False,0.65,0.562,7,-5.965,1,0.0345,0.0623,3.08e-05,0.076,0.88,123.674,4,punk-rock
+33555,6rZ17m2X1UIjsVn1zw4Ctm,FACE,SLIME,ПОДРУГА ПОДРУГ,50,164921,True,0.843,0.615,1,-5.696,1,0.243,0.0891,5.51e-05,0.14,0.616,153.075,4,emo
+35041,3jAjNZM5KFaiMrx40rdMmg,Banda Magníficos,Telefone Fora de Área 2008,Telefone Fora de Área,49,225266,False,0.603,0.849,1,-5.771,0,0.033,0.653,0.0,0.465,0.847,143.811,4,forro
+103686,1Ahl23AnosWeHePw39mH8C,Olivia Dean,Jingle Bell Rock 2022,Merry Christmas Everyone - For Nest Audio Sessions,0,154133,False,0.592,0.249,9,-8.86,1,0.0402,0.834,0.00125,0.113,0.155,90.521,4,soul
+113017,0qf2iUDfPDtrLeJFmOvVn6,Bethel Music;Steffany Gretzinger,Starlight (Live),King of My Heart - Live,63,299365,False,0.438,0.529,9,-9.224,1,0.0324,0.0113,0.0,0.109,0.395,136.147,4,world-music
+45143,0G35JrHAh7E6KtVC11eDv4,Los Tres Caballeros,Los Tres Caballeros,Dónde Estás,30,169819,False,0.784,0.461,3,-7.393,0,0.0321,0.842,1.74e-05,0.0965,0.841,91.919,4,guitar
+1470,6r1qi0ljLHnb7mOiE83au7,Bantunagojeje,Abre-Caminho,Abre-Caminho,19,226095,False,0.572,0.73,1,-12.687,1,0.0392,8.14e-05,0.822,0.105,0.815,129.706,4,afrobeat
+31136,434VcYrm3FPRRiW4jw5nLb,Wisin & Yandel;Chris Brown;T-Pain,Fiesta portatil,Algo Me Gusta De Ti,2,274946,False,0.626,0.769,11,-5.296,0,0.0325,0.00291,0.0,0.0598,0.237,127.949,4,electro
+10488,5RBJJqgq95xRoDaIWnzCkM,Aphrodite,Aphro Classics 3,Tower Bass,14,321379,False,0.723,0.989,0,-0.613,1,0.0958,0.00763,0.555,0.114,0.799,173.988,4,breakbeat
+14248,0fKWU5RXD8D8BqSJCJNsMp,Sweet Little Band,Beatles For Babies,Lucy In The Sky With Diamonds,38,229346,False,0.514,0.333,2,-10.672,1,0.0347,0.214,0.00367,0.204,0.338,99.962,4,children
+78417,2kR8KKJqEvYdBRkWAeDqaN,Mia Julia,Geile Zeit,Nr. 1,29,233645,False,0.574,0.792,1,-2.401,1,0.034,0.103,0.0,0.138,0.573,73.962,4,party
+807,05QEiRtbs57De7NxgUNOHp,Guus Dielissen,As It Was (Acoustic Instrumental),As It Was - Acoustic Instrumental,41,139612,False,0.287,0.245,11,-20.674,0,0.0493,0.915,0.836,0.112,0.624,84.056,4,acoustic
+30515,6hmhG1b4LEyNuashVvuIAo,Zara Larsson;MNEK,So Good,Never Forget You,74,213427,False,0.583,0.732,11,-5.728,0,0.0457,0.00312,9.86e-06,0.269,0.276,145.992,4,edm
+19440,3AiKS1mpEoLLoSR5SuUf9k,Brett Eldredge,Single Saturday Night - Country Songs,Drunk on Your Love,0,173960,False,0.443,0.831,11,-5.606,1,0.0615,0.414,0.0,0.204,0.586,182.056,4,country
+52317,5V1kidsZVgAUoeWHR6vb2Q,Shaver;Billy Joe Shaver,The Earth Rolls On,The Earth Rolls On,14,379400,False,0.391,0.632,4,-5.308,0,0.0288,0.000609,0.051,0.322,0.354,127.777,4,honky-tonk
+56109,36jYuqoGDDlfZBst0p4JGy,Ritviz,Mimmi,Mehfooz,56,142201,False,0.453,0.643,1,-9.842,1,0.0913,0.0855,0.000621,0.0891,0.318,91.992,4,indie-pop
+48610,0TYBkC9jZ5b8FPW7kn673t,Trespassed;MC Robs,Terrified,Terrified,54,202040,False,0.577,0.923,5,-2.1,1,0.0437,0.00594,0.032,0.233,0.0353,99.981,4,hardcore
+102154,5DdwOYaO8qF9wEphjjmFM0,Rono,Main Aur Tum - Single,Main Aur Tum,46,225344,False,0.622,0.114,4,-14.821,1,0.0609,0.908,1e-06,0.136,0.237,155.794,3,songwriter
+35590,66Ton8wO5oH1ZhjySX5GYR,Os Barões Da Pisadinha,Conquistas - EP 1 (Ao Vivo),Piseiro Estourou - Ao Vivo,40,153466,False,0.643,0.965,10,-2.427,1,0.0822,0.557,1.44e-06,0.908,0.774,172.026,4,forro
+113107,2YRx8jviX9HnvxD0uDIOma,Bethel Music;Dante Bowe,Revival's In The Air (Live),Champion - Live,60,526890,False,0.314,0.634,10,-7.168,1,0.0344,0.0207,7.52e-05,0.687,0.172,143.992,3,world-music
+68711,139nCjBRQCLgnWNRxBKAC7,Ozuna;GIMS;RedOne;FIFA Sound,Arhbo [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],Arhbo [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],63,219831,False,0.675,0.888,11,-3.343,1,0.035,0.12,0.00967,0.337,0.526,119.018,4,latino
+57701,0mr8FAnN9X70p5KRUwMIJx,awfultune,I Met Sarah in the Bathroom,I Met Sarah in the Bathroom,76,121374,True,0.675,0.408,0,-10.861,1,0.142,0.901,0.000714,0.16,0.229,90.111,4,indie
+83906,5OWWBPmbl5abcQlsCHieFK,Spencer Brown;Ben Böhmer,Phases,Phases,45,266730,False,0.702,0.659,9,-10.705,1,0.24,0.0742,0.849,0.191,0.118,124.019,4,progressive-house
+107600,2syYxXSHwiJueleWSDGY0Z,Washed Out,Purple Noon,Too Late,52,252409,False,0.43,0.874,8,-5.054,0,0.0543,0.127,0.0418,0.126,0.576,195.891,4,synth-pop
+71755,1eadPrzB2P0ikQcqhKSAtv,Bad Wolves,Disobey,Zombie,66,254805,False,0.448,0.826,2,-3.244,0,0.0319,0.00756,0.0,0.117,0.19,77.093,4,metal
+80618,3zqFsowz5iGbYIxZW5KlKw,Atif Aslam;Tanishk Bagchi,"Tera Hua (From ""Loveyatri"")","Tera Hua (From ""Loveyatri"")",60,214002,False,0.426,0.688,2,-5.25,1,0.0443,0.351,0.0,0.0998,0.239,118.586,5,pop-film
+92624,054qLeg034PXr1wM3DMstk,Cliff Richard & The Shadows,Summer Holiday,Summer Holiday - 2003 Remaster,47,129333,False,0.601,0.467,4,-10.041,1,0.0263,0.716,0.0,0.135,0.66,129.578,4,rockabilly
+59033,3BCHULJk8iiYoogvte63le,Alphaxone;protoU,Stardust,Observing Quasars,12,410486,False,0.079,0.146,5,-25.748,0,0.0407,0.795,0.916,0.112,0.0286,75.597,4,iranian
+93741,5o30AUzgF2rLaRCVUVJty3,Vladimir Nechaev,"Russkie narodnye pesni, Chast' 2",Byloe na Volge,0,272536,False,0.297,0.321,8,-10.224,0,0.038,0.982,5.64e-05,0.108,0.319,113.078,3,romance
+94827,1WrE2xWhT5gLrYq8D1oPYw,Vluestar,IDontWannaFall,IDontWannaFall,52,131374,False,0.528,0.25,1,-15.791,1,0.0579,0.824,0.44,0.123,0.446,172.234,4,sad
+81275,3HqSKkoH7DqzfJYrBqvzSq,Justin Bieber,Pop Christmas 2022,Rockin' Around The Christmas Tree,0,132732,False,0.464,0.642,5,-3.656,1,0.032,0.0189,0.0,0.0957,0.828,151.592,4,pop
+26837,1fQDZzKx8wDGN2XWXFneq6,Cameron's Bedtime Classics,Lullabies and Nursery Rhymes,Ten Green Bottles - Original Mix,19,34240,False,0.829,0.274,9,-15.798,0,0.137,0.897,0.877,0.109,0.642,114.309,4,disney
+99963,78vv48Ic6syaE6kWqDGY47,Catie Turner,i luv him.,i luv him.,59,225823,False,0.647,0.176,0,-9.501,1,0.0751,0.854,0.0,0.199,0.441,122.795,4,singer-songwriter
+85744,7186LhwrXw1yG2AhjCQivK,Chingadazo de Kung Fu,Me Pongo Hasta la Madre Porque Estoy Hasta la Madre,Epitafio (Perdón por Ser Rock And Roll),37,151558,False,0.577,0.894,9,-2.555,1,0.0413,0.0104,0.0,0.36,0.77,127.513,4,punk-rock
+66344,0eKxR0zBRBREfjpULNNy9J,Cooltime Kids,30 Kids' Halloween Party Tracks,Somebody's Watching Me,16,223066,False,0.807,0.729,1,-7.514,0,0.0378,0.0152,0.0,0.081,0.975,121.982,4,kids
+10168,2CWEiXeb49EQ68m8BvQqDe,Stanton Warriors;Lily Mckenzie,Sound of Punks,Too Long - Vip Mix,18,358820,False,0.674,0.923,10,-3.976,0,0.031,0.00126,0.486,0.0939,0.324,129.99,4,breakbeat
+78238,51qCFidF9VJ1ifEfnh64vJ,Brings,Karneval 2022 100%,Superjeilezick - Party Mix,0,264880,False,0.768,0.969,4,-4.345,0,0.116,0.16,1.71e-06,0.342,0.707,142.954,4,party
+69295,0Of7f5pjovApGy1H0fmoGg,Sujatha;Sripathi Panditaradhyula Balasubrahmanyam,Youth (Original Motion Picture Soundtrack),One Inche,32,280999,False,0.736,0.56,4,-13.614,0,0.124,0.419,0.000155,0.339,0.772,92.022,4,malay
+7302,6f249Hnx4ZO5Ioug2uS4r9,Sara Watkins,Under the Pepper Tree,Night Singing,50,131248,False,0.426,0.056,11,-18.751,0,0.0347,0.955,0.00612,0.11,0.0728,131.127,4,bluegrass
+64483,1qG5YcviyX2U4vQti2QDQH,Dean Martin,pov: you rock around the christmas tree,Let It Snow! Let It Snow! Let It Snow!,0,115240,False,0.484,0.332,1,-10.312,1,0.037,0.787,0.0,0.373,0.683,134.999,4,jazz
+62296,6WR1FDn5HIuKtV2k5rFKMw,Jamie Cullum,pov: you saw mommy kissing santa claus,So Many Santas,0,208413,False,0.508,0.706,1,-6.294,1,0.0475,0.15,0.0,0.376,0.479,114.842,4,j-pop
+102036,0v77QqHiZUvfJkCk2rGRqw,Jasleen Royal;B Praak;Romy;Anvita Dutt,Shershaah (Original Motion Picture Soundtrack),Ranjha,64,228855,False,0.611,0.566,1,-5.861,1,0.0388,0.507,0.0,0.0971,0.312,82.984,4,songwriter
+60993,2RbV6HOnfgclD82BuxuKHM,Blackstreet,Blackstreet,Happy Home,22,337306,False,0.548,0.504,6,-7.907,0,0.0567,0.136,0.0,0.145,0.6,188.67,3,j-dance
+89270,3oxGJdepSlIwJxjyvtPxXT,Jhayco;J Balvin;Bad Bunny,Homecoming Latin Party,No Me Conoce - Remix,0,309120,False,0.804,0.786,10,-3.837,0,0.0735,0.144,0.0,0.0928,0.575,91.992,4,reggaeton
+44378,1qIQeMHFw09UjBpgrsrdys,Linkin Park,Hybrid Theory (20th Anniversary Edition),One Step Closer,52,157333,False,0.492,0.969,9,-4.419,1,0.0492,0.00144,1.36e-06,0.0789,0.538,95.137,4,grunge
+100297,3HvgGChFNkR9sTdBSgNbba,Lasse Stefanz,Röd Chevrolet,Lyckan inom räckhåll,38,203506,False,0.756,0.688,3,-9.638,1,0.0263,0.0248,0.0,0.214,0.716,135.009,4,ska
+100408,4IzC7Cv60AgXj2rIW1N84M,Nonpalidece,Activistas,Herencia,38,226869,False,0.715,0.466,5,-11.862,0,0.0896,0.00334,2.23e-06,0.355,0.691,144.098,4,ska
+72713,5fI7BQ3NERlq6YdldHVQqz,The Plot In You,DISPOSE,RIGGED,48,260826,True,0.558,0.583,6,-6.445,1,0.0488,0.00303,0.000287,0.142,0.169,119.988,4,metalcore
+41845,5izs4NElu6H1qZe1xtP4xO,Epica,We Will Take You With Us,Cry For The Moon - Sahara Dust Demo,21,405986,False,0.427,0.625,2,-9.084,0,0.0272,0.108,0.0133,0.0956,0.192,89.978,4,goth
+65371,555NYWQ1PbmLJiTW6XFwtr,Raghu Dixit,Just Maath Maathali,Munjaane Manjalli,52,340244,False,0.39,0.505,9,-8.671,1,0.0381,0.421,0.0,0.0918,0.28,113.706,4,k-pop
+76469,2MJhYjlmSHLGblwqnblweV,William Christie,Purcell : King Arthur,Purcell : King Arthur : Overture to Act 1,23,113333,False,0.452,0.151,0,-22.641,0,0.0435,0.849,0.177,0.592,0.67,139.536,4,opera
+46717,3w0YKYj4k9b8y0XDBnRDJf,The Nightraver;DJ Trevor,Around The World,Around The World - Radio Version,17,239328,False,0.578,0.949,1,-8.717,1,0.0424,0.0231,0.341,0.358,0.259,164.828,4,happy
+44514,1gyee1JuFFiP476LQpRMYU,Chevelle,Wonder What's Next (Expanded Edition),The Red,70,238400,False,0.509,0.843,1,-3.318,0,0.0488,0.000671,0.000803,0.348,0.332,140.055,3,grunge
+55083,4eu27jAU2bbnyHUC3G75U8,Pritam;Benny Dayal;Shefali Alvares,Yeh Jawaani Hai Deewani,Badtameez Dil,65,252760,False,0.806,0.932,2,-2.228,0,0.0684,0.24,0.0,0.216,0.792,106.021,4,indian
+22484,1gUrib1Zs9FCjWQhqQX6dh,Eisregen,Marschmusik,Fleischbrand,24,329426,False,0.446,0.939,9,-6.032,1,0.0771,2.06e-05,0.00343,0.354,0.315,140.049,4,death-metal
+37552,7q6lr1W6cmGWijl5kCv5RG,Eazy-E,It's On (Dr. Dre) 187um Killa,Real Muthaphuckkin G's,50,332626,True,0.735,0.797,11,-4.611,0,0.285,0.0174,0.0,0.62,0.731,170.444,4,funk
+83471,483XiZ5o13Cc1zoWV7jGml,Oliver Heldens;Becky Hill,Gecko (Overdrive) [Radio Edit],Gecko (Overdrive) - Radio Edit,68,165440,False,0.609,0.885,0,-5.469,1,0.0642,0.00521,1.15e-05,0.336,0.76,124.959,4,progressive-house
+3931,5BCYtpbTyUQSMRwDVPb5wk,Baby Queen,The Yearbook,Dover Beach,62,218053,False,0.581,0.832,6,-5.48,1,0.0514,0.0753,0.0,0.0773,0.678,99.908,4,alternative
+103159,6O5TrlFWTYvznd9fMC0VvU,Adele,25,When We Were Young,79,290900,False,0.376,0.595,3,-5.936,1,0.0496,0.303,0.0,0.095,0.265,144.361,4,soul
+100140,0vAsaaesr1NBIkvEqnddCJ,Los Fabulosos Cadillacs,Yo Te Avisé,Yo Te Avisé - Remasterizado 2008,44,187520,False,0.73,0.889,4,-6.021,1,0.0568,0.0787,0.00515,0.408,0.963,93.56,4,ska
+69276,3d93Il9hPa1YJLBMD9xAGd,Sujatha;Madhu Balakrishnan,Rock n' Roll (Original Motion Picture Soundtrack),Manjadi Mazha,33,262346,False,0.669,0.683,4,-4.994,1,0.0279,0.284,0.000156,0.278,0.635,126.017,4,malay
+7207,7MdoheA6np37rjQOG42SYF,Alison Krauss;John Waite,A Hundred Miles Or More: A Collection,Missing You,53,281306,False,0.598,0.736,11,-6.536,1,0.0238,0.00167,0.00179,0.194,0.418,103.233,4,bluegrass
+74143,5qXPkVxnp3IyU9Bn5fRV3d,Alceu Valença;Orquestra Ouro Preto,Valencianas (Ao Vivo),La Belle de Jour-Girassol - Ao Vivo,47,424786,False,0.326,0.581,0,-10.868,1,0.0384,0.286,0.000205,0.691,0.614,105.032,4,mpb
+84291,4MLBqAEzNN89o2M9h92Z26,The Beatles,Let It Be (Remastered),Get Back - Remastered 2009,66,189386,False,0.761,0.592,2,-9.836,1,0.0586,0.492,0.00626,0.61,0.332,123.095,4,psych-rock
+45101,5oDDFjWMz0KiMmRzWSFfQ6,AcousticTrench,Paradise,Paradise,42,170125,False,0.507,0.191,5,-16.342,1,0.0408,0.99,0.933,0.108,0.221,132.131,4,guitar
+58118,2KsHzM4L7ThhNJB6MHXkPx,Rammstein,Zeit,Zeit,70,321686,False,0.55,0.569,7,-7.683,0,0.0462,0.132,1.47e-05,0.174,0.0518,123.179,4,industrial
+65911,0ErzcmZ2gIwX7X0xSMQPix,NCT;NCT U,NCT 2018 EMPATHY,BOSS,66,210641,False,0.787,0.543,10,-6.7,0,0.037,0.0233,0.0,0.0861,0.332,99.026,4,k-pop
+23103,3BbD2sqk7P7Rc9V0KF9o4s,Joshwa;Lee Foss,My Humps,My Humps,67,186124,False,0.862,0.79,4,-8.412,0,0.0672,0.0418,0.00615,0.0746,0.587,129.005,4,deep-house
+79683,50RTSw2EyTVOcb4iIBHOPl,Smyang Piano;tamagopalette,No Hard Feelings,Autumn Leaves - Lofi Edit,38,154916,False,0.541,0.242,6,-22.273,1,0.0297,0.947,0.922,0.108,0.0639,112.121,4,piano
+95716,3QIgCcBelIs4mef2if5IFL,Gabino Pampini,50 Años,5 Pa´ las 12,29,312373,False,0.739,0.792,0,-5.178,1,0.0598,0.723,8.21e-05,0.589,0.917,98.304,4,salsa
+44101,3BnBKNItMng824sLx0pUfy,Linkin Park;Steve Aoki,RECHARGED,A LIGHT THAT NEVER COMES,62,229439,False,0.687,0.871,0,-5.531,1,0.0689,0.00225,0.00708,0.134,0.539,115.0,4,grunge
+86741,7LgxYvP8zzKSapwngbxAeU,Ultraje a Rigor,O mundo encantado do Ultraje a Rigor,Nós vamos invadir sua praia - Avenida,38,254906,False,0.509,0.97,4,-6.732,1,0.0697,0.00951,0.000234,0.0459,0.665,169.121,4,punk
+2265,00gxx5tCbWPxr76vGNED8B,Neon Trees,Weihnachtspop 2022,Holiday Rock,0,177345,False,0.529,0.818,6,-6.622,1,0.04,6.5e-05,0.0,0.354,0.684,148.173,4,alt-rock
+94475,0icgGg4BN47ILHEhOSaFgh,PmBata,I Would Never,I Would Never,44,157038,True,0.766,0.469,9,-8.51,1,0.176,0.331,0.0,0.11,0.59,92.03,4,sad
+66955,2xKkZ9xk7tqNuR2QJRxS4P,Dora The Explorer,Dora The Explorer,When You Grow Up What Will You Be?,13,84786,False,0.648,0.668,0,-5.333,1,0.0365,0.0617,0.00105,0.273,0.851,174.86,4,kids
+19884,55Kb9jM9W9s9axYfaZ8Op1,Derek & The Dominos,On air 70's Hits,Layla - 40th Anniversary Version / 2010 Remastered,1,423840,False,0.403,0.903,1,-3.88,1,0.0664,0.574,0.305,0.287,0.498,115.669,4,country
+25421,0QIxgtgX9oV8dXua5UPEdU,Mat.Joe;Ninetoes,Toolroom Amsterdam 2022,Clove,3,186240,False,0.733,0.956,4,-8.004,0,0.0618,0.0645,0.282,0.598,0.428,125.022,4,disco
+44802,5tavbOJXnynWlwijfausey,Linkin Park,Reanimation,By_Myslf (Josh Abraham and Mike Shinoda Reanimation),41,222440,False,0.552,0.965,8,-4.873,0,0.102,0.000636,0.0924,0.119,0.258,103.212,4,grunge
+78232,4LQs2b9Ed30leEuPhfBb5M,Brings,Best Of Karneval,Sünderlein,0,240920,False,0.57,0.904,0,-2.876,1,0.0601,0.00284,0.0,0.253,0.478,128.985,4,party
+46334,7E1qcVY8L6Id1FzxJWEyWc,Nosferatu,Sanctity Of Space,Sanctity Of Space - Edit Version,22,323595,True,0.479,0.995,7,-5.068,0,0.41,0.424,0.0222,0.166,0.116,177.997,4,happy
+103487,5xe8JKOPu53Q2Fa2FRuCfZ,Simply Red,Planet 80's,Come to My Aid - 2008 Remaster,1,245106,False,0.771,0.898,11,-6.432,0,0.0404,0.299,0.0899,0.0889,0.961,116.204,4,soul
+50783,54iiSzKwbQfj8Qvlujp8w9,Riff,Que Sea Rock,Tigre Hotel,21,279000,False,0.421,0.884,9,-4.85,1,0.0529,2.09e-05,0.0614,0.908,0.401,127.521,4,heavy-metal
+12028,0SufgKHlxmtDSk30hdPWwz,my little airport,寂寞的星期五,憂傷的嫖客,40,118514,False,0.595,0.405,9,-9.945,1,0.0298,0.315,0.0426,0.108,0.464,108.051,4,cantopop
+112278,7rFkmqlY34Jt0iRfENJoWM,Sokrat St;Beta Berk Bayındır,Grafomani,Gregoryen,43,187562,True,0.765,0.525,2,-11.767,1,0.0924,0.312,0.000229,0.0991,0.42,122.778,4,turkish
+29623,6f0XqZKDhD5EOTziuKYyq1,Excision;Wooli;Trivecta;Julianne Hope,Evolution EP,Oxygen,50,218750,False,0.516,0.62,4,-5.894,1,0.0325,0.266,0.0,0.116,0.148,145.067,4,dubstep
+60333,1LSVZqz404v3uh5icAkAyJ,Vybz Kartel,Pon Di Gaza 2.0,Story of My Life,24,157786,False,0.667,0.782,11,-6.673,0,0.367,0.0173,0.0,0.16,0.76,111.753,4,j-dance
+29252,6NZunfz5wbY8pYeDDlJUas,Crankdat,Redo,Redo,50,197260,False,0.62,0.935,9,-2.501,0,0.0465,0.146,0.0,0.898,0.386,145.963,4,dubstep
+93931,5IBupHRZr0lvSXmHyq5fRX,Yuri Morfessi,"Шедевры русской эстрады. Мама, я жулика люблю",Дни за днями катятся,0,173760,False,0.369,0.266,3,-10.591,0,0.0366,0.992,0.0,0.372,0.31,99.986,3,romance
+98022,3qx8CGPy08JJuclpmnivzL,Idina Menzel;Michael Bublé,Merry Christmas,Baby It's Cold Outside,0,166146,False,0.553,0.476,0,-8.869,1,0.0649,0.647,0.0,0.281,0.558,113.4,3,show-tunes
+25845,2sKWDtTkMy4vkVaWevhwCr,Allessa,Beste Weihnachtslieder,Zu Weihnachten wünsch ich mir Dich,0,181080,False,0.758,0.922,2,-5.427,1,0.0323,0.155,0.0,0.0465,0.97,112.028,4,disco
+99015,06vNG6CiV4k8oNA0wUUAO7,Stephen Sanchez,Until I Found You (Piano Version),Until I Found You - Piano Version,74,184895,False,0.603,0.148,7,-10.449,1,0.0279,0.927,0.0,0.101,0.228,95.451,3,singer-songwriter
+52725,7BlntBJKtNO7kuLtZgK63u,George Jones,"We Found Heaven Right Here On Earth At ""4033""",Back In My Baby's Arms Again,12,120480,False,0.614,0.415,9,-10.523,1,0.0268,0.733,0.0,0.263,0.748,95.987,4,honky-tonk
+65478,1NHl9g36Ebu3g16y0vtUNV,BTS,BE,Fly To My Room,67,222242,False,0.764,0.526,11,-7.355,1,0.212,0.0484,0.0,0.0718,0.588,114.91,4,k-pop
+52338,175Je0kJDS8ETelYmxUWOn,Hank Williams,The Complete Hank Williams,When The Book Of Life Is Read,14,84160,False,0.535,0.292,7,-11.86,1,0.114,0.933,0.0943,0.21,0.471,68.768,3,honky-tonk
+97710,7vyNpyHgzn7GzeGQfGx6sa,Turma do Pagode;Thiago Brava,Atrasadinha / Notificação Preferida (Ao Vivo),Atrasadinha / Notificação Preferida - Ao Vivo,45,346758,False,0.56,0.67,7,-8.81,1,0.0746,0.597,0.0,0.36,0.589,87.139,4,sertanejo
+27260,1T6HkH2yp8GCheizVFBv9X,A.M.C,VOID LP,Bad News,20,177931,False,0.772,0.994,7,0.041,1,0.17,4.34e-05,0.806,0.346,0.59,173.956,4,drum-and-bass
+5980,3ozivYJGJGq6TSzdy8m64X,Capcom Sound Team,デビル メイ クライ 3 オリジナル・サウンドトラック,"""DEVILS NEVER CRY""(スタッフロール)",55,319906,False,0.264,0.951,7,-7.356,1,0.146,0.000894,0.0442,0.127,0.159,149.99,4,anime
+72008,2gT72HL4Y84K2Mle3miAMJ,Bring Me The Horizon,DiE4u,DiE4u,69,207141,True,0.355,0.919,7,-3.771,1,0.356,0.00234,0.000313,0.262,0.259,159.922,4,metalcore
+9086,4vLSO7Eb2ye1co0IObd0yY,Colo de Deus,Ser Mais do Que Ter (Ao Vivo),Acaso Não Sabeis - Ao Vivo,51,400573,False,0.358,0.555,7,-7.033,1,0.0407,0.685,0.0,0.141,0.277,124.424,4,brazil
+93624,4WHgIFXKIe8KjzRL3X12xK,Nikolay Nikitskiy,Velikie ispolniteli Rossii XX veka: Nikolay Nikitskiy,Snilsja mne sad,0,178613,False,0.19,0.315,7,-10.158,1,0.0406,0.94,6.08e-06,0.115,0.0998,81.573,4,romance
+27914,6rYTkvJ0xkqr1LYIztpFiR,S.P.Y,Hospitality In The Park,Mr. Nobody,16,346049,False,0.397,0.978,10,-2.837,0,0.0684,0.000577,0.9,0.155,0.392,170.025,4,drum-and-bass
+74344,2qCombkjuqWREOT8xvSflG,Jorge Ben Jor,Grandes mestres da MPB,W / Brasil (Chama o síndico),44,319933,False,0.568,0.889,0,-7.734,1,0.0702,0.217,5.79e-06,0.66,0.803,186.521,4,mpb
+33942,3o0J0f1b93w0vZ5oMwnKIr,Sugar Kane,Por Nossa Paz,Medo,34,208280,False,0.401,0.953,11,-3.354,0,0.065,5.99e-05,0.000791,0.319,0.644,122.863,4,emo
+70433,7iXPSlDdL0EQwPFtUR8ye1,BY2,TWINS,我知道,54,250026,False,0.674,0.584,5,-5.784,1,0.0319,0.678,0.0,0.098,0.29,115.92,4,mandopop
+22816,58Z83tSbShyHxCwqTCE8M6,Goatwhore,Vengeful Ascension,"Under the Flesh, Into the Soul",21,273266,False,0.327,0.989,1,-6.425,1,0.0839,2.67e-06,0.11,0.107,0.347,170.015,4,death-metal
+21590,2kTFI5CLvUTC6Dp7ea5UpS,Chronic Law,Dominance,Nuh Trust Nobody,29,155904,False,0.76,0.554,9,-5.52,0,0.373,0.39,0.0,0.14,0.385,66.747,5,dancehall
+103639,1D2Iygsy0wXVAZaM1W8ds4,Lianne La Havas,Low-Key Hits,Lost & Found,0,267746,False,0.517,0.349,2,-11.527,0,0.0356,0.818,1.04e-06,0.123,0.142,134.058,4,soul
+17711,6Rp9xHx6X5JgZMTXIcRCEY,Infraction,Freaky,Freaky,33,202105,False,0.66,0.962,9,-3.221,1,0.0363,0.00028,0.93,0.346,0.694,113.987,4,club
+100899,51rCtjF9LYjaFDArUyv8jc,Los Auténticos Decadentes,En Vivo en el Palacio de los Deportes - 25 Aniversario,Somos - Vivo en el Palacio de los Deportes,34,204251,False,0.516,0.947,2,-4.478,1,0.209,0.14,0.0,0.967,0.597,120.661,4,ska
+100432,5KhZjG6XuJpNurvBCFmLk5,Intoxicados,Otro Día en el Planeta Tierra,Espero Que la Vida,37,163665,False,0.494,0.683,7,-8.103,1,0.0342,0.124,1.34e-05,0.554,0.583,187.922,4,ska
+34566,2LXtyj95dK56ENS1QLt4IB,Bon Iver,Blood Bank,Beach Baby,72,160093,False,0.669,0.0809,0,-17.282,1,0.0365,0.983,0.41,0.114,0.0922,114.355,3,folk
+92607,0tPLecvcusN5pIphE1BQur,João Gordo;Marisa Orth,Brutal Brega,Não Se Vá,25,204000,False,0.541,0.859,4,-6.023,1,0.0414,0.00581,0.0,0.452,0.699,135.027,4,rockabilly
+3437,6vMAhCWv2XzOqXj6pYTh5H,Jimmy Eat World,Alternative Christmas 2022,Last Christmas,0,267493,False,0.532,0.842,2,-6.152,1,0.0403,0.00131,1.2e-06,0.33,0.715,126.042,4,alternative
+29996,3pnCeZNsoRXi2b5DbsOpqV,Jason Ross;RUNN,Atlas,More To Life (feat. RUNN),36,224181,False,0.551,0.812,10,-5.186,1,0.0482,0.227,3.63e-06,0.122,0.384,110.02,4,dubstep
+111314,2Yz2Z1ENB85nYrK3Rg2qxO,Bonobo;Grey Reverend,The North Borders,First Fires,45,278293,False,0.606,0.408,8,-10.539,1,0.0362,0.385,0.29,0.437,0.211,110.01,4,trip-hop
+16938,2nYrRZDwNr6PozbY68pTF8,Wolfgang Amadeus Mozart;Arthur Grumiaux;Walter Klien,Mozart - All Day Classics,"Sonata for Piano and Violin in E flat, K.481: 3f. Variation 5",9,75986,False,0.336,0.155,0,-20.784,0,0.0399,0.99,0.791,0.153,0.871,166.114,3,classical
+111501,2uXidnW2mwi9kk4ZWVr0n5,Gramatik;Adrian Lau;ProbCause,Epigram,Satoshi Nakamoto,46,266670,True,0.43,0.906,8,-3.285,1,0.331,0.0111,0.0,0.0679,0.754,179.619,4,trip-hop
+7899,6NxBxwOJGwN8DbfwwQfoFA,Flatt & Scruggs,Foggy Mountain Banjo,Fire Ball Mail,20,112213,False,0.369,0.782,7,-8.013,1,0.0356,0.162,0.971,0.268,0.962,127.015,4,bluegrass
+15522,4gz5ioUWuYkmtBGKXVZkXY,moow;Lotte Kestner,I Can't Tell You How Much It Hurts,You're in My Head,59,97050,False,0.751,0.197,2,-11.627,1,0.11,0.958,0.944,0.096,0.324,140.193,4,chill
+2228,1f9jv3jIHqwZhVW7NMAgYN,Pantera,Groove Metal Roots & Branches,Mouth for War,1,236720,False,0.361,0.97,8,-5.69,0,0.0837,6.58e-06,0.000162,0.039,0.561,156.96,4,alt-rock
+16367,0Hk2PNJ4Ac4q9g72MSoqi7,Dream Theater,Metal,Under a Glass Moon,0,423240,False,0.506,0.853,1,-9.989,0,0.0488,5.61e-05,0.097,0.347,0.594,145.691,4,classical
+88848,2g9fVupIy2qbQwabYzVnUv,MORADA,Uma Só Voz - Vol. 01 (Ao Vivo),Não Há Amor Igual - Ao Vivo,47,352875,False,0.355,0.682,11,-6.936,1,0.0304,0.456,6.42e-06,0.978,0.242,149.706,4,reggae
+87524,6CKlOEq2vAnjQqPP55xh6G,Legião Urbana,Como É Que Se Diz Eu Te Amo (Ao Vivo / Vol. 2),Pais e Filhos - Ao Vivo,43,281520,False,0.468,0.657,7,-5.454,1,0.0233,0.09,5.65e-05,0.697,0.501,97.547,4,r-n-b
+53180,2w6M3ukTNm1U8JVHjLSJVI,Becky Hill;Joel Corry,Pop Hits Now,HISTORY,0,176609,True,0.674,0.86,8,-3.318,1,0.0369,0.155,3.21e-06,0.359,0.771,122.975,4,house
+28507,2sm2f0mbOnfCi1MOLIegdV,Koven,Gold / YES,Gold,46,260800,False,0.377,0.779,5,-2.631,1,0.0425,0.0184,3.89e-05,0.207,0.29,150.279,4,dub
+8503,4kH98W7Wqeycg6CzrrX8JP,Sam Tinnesz,Far From Home (The Raven),Far From Home (The Raven),52,264761,False,0.171,0.448,3,-10.388,0,0.0468,0.146,0.000258,0.115,0.132,187.15,3,blues
+65691,4gMPlHHAjOQnUrhsuqHivn,BOL4,Red Diary Page.1,To My Youth,68,222680,False,0.424,0.564,9,-4.619,1,0.0563,0.685,0.0,0.292,0.441,173.334,4,k-pop
+61165,0axnhwSiZbfnSSpTHss0W8,Seiko Matsuda,風立ちぬ,一千一秒物語,27,262186,False,0.657,0.704,3,-5.936,1,0.0271,0.274,0.0,0.203,0.619,123.154,4,j-idol
+1081,2SPPB8Wi85U3cn6ptXLsR4,Criolo;Emicida,Criolo E Emicida Ao Vivo (Live),Demorô - Live,33,213773,False,0.549,0.901,2,-6.208,1,0.296,0.721,0.0,0.913,0.35,152.298,4,afrobeat
+13021,0YVZkKm7o7kpCbvD6IoSVZ,Fast Eddie,Jack to the Sound,Let's Go,23,308225,False,0.821,0.833,0,-6.701,1,0.0343,0.000887,0.637,0.0603,0.948,124.439,4,chicago-house
+79791,6CDQBADsdzJwc3qZ3OPDHH,Red Garland;Paul Chambers;Art Taylor,Red Garland's Piano,Almost Like Being In Love,57,290293,False,0.561,0.346,0,-12.596,0,0.0409,0.873,0.399,0.104,0.697,93.689,4,piano
+88526,3fbQXzBfdtRIk1vTIsFeMt,Guaynaa,Bájale como 7500,Rompe Rodillas,0,148680,False,0.778,0.66,6,-8.054,0,0.0482,0.125,0.0,0.0316,0.945,91.971,4,reggae
+1415,28O6p4dnSLFfasqPDhGgGS,Sarah Téibo;Tneek,Keep Walking,Safe in You,21,232240,False,0.5,0.778,9,-5.025,0,0.0742,0.0422,1.2e-06,0.116,0.514,75.145,4,afrobeat
+107819,7J40nnJbQyreKOc3BTiuYD,The Pirouettes,Equilibre,Tu parles trop,24,195626,False,0.7,0.496,0,-8.64,1,0.0494,0.31,0.0,0.204,0.459,100.058,4,synth-pop
+79754,4PUB0fooIq7UudnzAKHjeS,Fonzi M,"Anime Piano Music Collection in Fall, Vol. 2","Fukashigi no Carte (From ""Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai"") [Ending]",44,102500,False,0.405,0.255,2,-17.557,0,0.0478,0.981,0.871,0.124,0.116,99.062,4,piano
+82305,2UJZ9VmOZBBIroB1KifAFL,Dead To Me,Little Brother,Don't Wanna,25,156293,False,0.206,0.897,1,-6.695,0,0.0606,3.55e-05,0.000634,0.138,0.522,186.521,4,power-pop
+13117,2dHCfHPFdccesaPhiisAed,Frankie Knuckles;Adeva,Welcome To The Real World,Keep It Real,15,284560,False,0.701,0.79,0,-10.226,0,0.0369,0.0101,0.000237,0.142,0.851,120.506,4,chicago-house
+53234,4fkqyLMUKC77EvOSGUWUhr,James Hype;Miggy Dela Rosa,Mega Hits Autumn/Fall 2022,Ferrari,1,186661,False,0.847,0.69,1,-7.877,0,0.0493,0.0127,6e-05,0.0526,0.692,125.004,4,house
+90058,1hZnDaUq0F8VLn800aAbJK,Los Apson,"Amores Incomparables, Vol. 3",Fue en un Cafe,47,191040,False,0.734,0.458,4,-5.547,1,0.0287,0.685,0.0,0.0877,0.718,106.25,4,rock-n-roll
+103157,1Cv1YLb4q0RzL6pybtaMLo,Surfaces,Where the Light Is,Sunday Best,77,158571,False,0.878,0.525,5,-6.832,1,0.0578,0.183,0.0,0.0714,0.694,112.022,4,soul
+52871,4ejPSRcQzvKTzdXxf10E9H,Eddie Noack,Presenting Eddie Noack,Shake Hands with the Blues,11,120493,False,0.655,0.409,7,-10.731,1,0.0345,0.804,8.79e-05,0.177,0.877,153.4,4,honky-tonk
+9849,1nq949J6RDPrlBkTXrhqnx,Frejat,Só as Melhores do Pop Rock Brasileiro,Segredos,0,233533,False,0.581,0.731,7,-5.189,1,0.0289,0.192,0.0,0.405,0.579,127.58,4,brazil
+74872,5fieFf07vbOb1onmrzfemm,Palavra Cantada,Bafafá,Tartaruga e o Lobo,40,210083,False,0.759,0.304,2,-12.332,0,0.0638,0.828,2.38e-05,0.145,0.857,93.79,3,mpb
+6718,17al11TqKQrLfpmC3dHh3Q,Deafheaven,10 Years Gone (Live),Language Games - Live,17,351719,False,0.197,0.957,5,-5.827,1,0.0969,1e-05,0.924,0.057,0.073,138.224,4,black-metal
+46697,5CZbKlSalevStRV1WyMt9k,Scooter,24 Carat Gold,I Was Made For Lovin' You,18,142333,False,0.607,0.974,9,-9.503,0,0.0647,0.000538,0.00126,0.11,0.891,147.375,4,happy
+82015,6vMAhCWv2XzOqXj6pYTh5H,Jimmy Eat World,Alternative Christmas 2022,Last Christmas,0,267493,False,0.532,0.842,2,-6.152,1,0.0403,0.00131,1.2e-06,0.33,0.715,126.042,4,power-pop
+44066,0ADZ5dmXhlfzjMw6lefoPl,Nickelback,All the Right Reasons,Far Away,73,238173,False,0.518,0.797,6,-5.153,1,0.0309,0.000681,0.0,0.107,0.293,132.918,4,grunge
+16062,7yomSmHohUtooAkcmJTFsh,Johann Sebastian Bach;Albrecht Mayer;Beni Araki,Classical Christmas 2022,"Christmas Oratorio, BWV 248 / Pt. 2: Sinfonia",1,307920,False,0.145,0.135,7,-16.841,1,0.0429,0.978,0.971,0.323,0.0535,77.975,3,classical
+70230,6A4wVKbcg0mRriCFjZzX0Z,David Tao,黑色柳丁,Melody,50,269000,False,0.68,0.454,1,-6.123,0,0.0302,0.833,1.32e-06,0.102,0.24,109.949,4,mandopop
+79060,3UhXPxLDFKCj1ZO6mmtV0a,OneRepublic,Dreaming Out Loud,Apologize,74,208106,False,0.593,0.74,8,-6.12,1,0.0339,0.363,2.22e-05,0.102,0.502,118.008,4,piano
+18990,78u7yfGcPwTcyijAYfE463,Christopher Titus,Angry Pursuit of Happiness,Arm the Children,20,812378,True,0.601,0.85,6,-7.233,0,0.957,0.93,0.0,0.703,0.27,83.546,4,comedy
+55887,2jhl4HxYbNC5OPvqxiodUG,Osho Jain,Saar,Kya Dekhu,41,185059,False,0.612,0.205,6,-12.279,1,0.0307,0.884,1.98e-06,0.139,0.31,82.953,4,indian
+27942,4IJadjSjtQV99ypuw9x0EZ,Netsky,2 Deluxe,911,15,203917,False,0.548,0.924,10,-4.124,0,0.0832,0.00039,0.669,0.295,0.66,174.089,4,drum-and-bass
+42125,78OZoSQ67xRZjNqgQEiFxW,Milking the Goatmachine,Greatest Hits - Covered in Milk,Wake Me Up,18,248840,False,0.49,0.994,3,-4.474,1,0.145,0.000107,0.636,0.14,0.311,113.01,4,grindcore
+80762,1RGbMd4J28QykKdQam9Ef6,Nakash Aziz,Chal Mohan Ranga,Vaaram - First Look Somavaaram,57,235520,False,0.506,0.804,4,-7.277,0,0.104,0.361,4.07e-06,0.544,0.748,81.795,3,pop-film
+84302,5XTdMVT5i5qcfyTXWxhxVZ,Jim Morrison;The Doors,An American Prayer,Ghost Song,56,170666,False,0.764,0.48,0,-13.63,1,0.0819,0.416,0.316,0.107,0.705,110.175,4,psych-rock
+58072,0xrkyEMkG4dVa5OMLQZOX8,Rammstein,Sehnsucht,Engel,70,264266,False,0.637,0.658,2,-5.775,1,0.0291,0.00918,0.00229,0.295,0.328,96.072,4,industrial
+901,5Pk2JQFKZyFnA9e7BAQQQm,Jonah Baker,Stuck with U (Acoustic),Stuck with U - Acoustic,51,188181,False,0.558,0.209,8,-8.934,1,0.0515,0.852,0.0,0.111,0.41,174.887,3,acoustic
+98884,1grRmO20uWLRqWZc8g5me1,Charlotte Heinke;Jerry Marwig;Carolin Spieß;Bernhard Hofmann;Markus Richter,Heisse Ecke - Das St. Pauli-Musical,Reeperbahn,20,160373,False,0.438,0.634,8,-9.146,1,0.0319,0.0451,0.0,0.421,0.754,182.087,4,show-tunes
+61563,5ihY3y4Kq3aqXBmDUNOU6t,Momoiro Clover Z,"MOMOIRO CLOVER Z 6th ALBUM TOUR “祝典""(Live at 日本武道館 2022.5.15)",なんとなく最低な日々 (Live at 日本武道館 2022.5.15),21,256052,False,0.722,0.886,1,-4.313,1,0.0651,0.446,0.000159,0.938,0.761,99.976,4,j-idol
+1489,5SeUD53c2e4fyuHZ7cPOyM,The New Mastersounds;Eddie Roberts,The Deplar Effect,Georgie Famous,22,218106,False,0.442,0.804,11,-9.555,0,0.0806,0.0115,0.854,0.162,0.589,150.144,4,afrobeat
+101264,4Xh9F5OQyJjN9Gx7IUiL0n,Outside Broadcast Recordings,Rain Sound Recouperation,Soggy Afternoon,43,224022,False,0.0661,1.0,10,-16.847,1,0.0535,0.358,0.98,0.898,1e-05,75.146,4,sleep
+3006,60a0Rd6pjrkxjPbaKzXjfq,Linkin Park,Hybrid Theory (Bonus Edition),In the End,85,216880,False,0.556,0.864,3,-5.87,0,0.0584,0.00958,0.0,0.209,0.4,105.143,4,alternative
+85890,5FKK3okBy46VSKnqZ4UQ68,Comunidade Nin-jitsu,Ao Vivo no Opinião,Ah! Eu Tô Sem Erva - Ao Vivo,35,212240,False,0.513,0.917,0,-4.728,0,0.123,0.01,0.000129,0.841,0.343,127.881,4,punk-rock
+66656,2U80NG85qFEZGSFSkq1UpG,Babyboomboom,English and Spanish,"Itzy Bitzy Spider (Itzi, Bitzi, Araña)",21,81800,False,0.885,0.175,11,-14.671,1,0.195,0.866,0.0,0.0905,0.691,116.19,4,kids
+32641,36ngsHlecse9B3K7YoON60,Usted Señalemelo,Pastizal,Pastizal,37,232271,False,0.678,0.649,4,-8.305,1,0.0414,0.0297,0.00152,0.222,0.479,104.959,4,electronic
+106868,1blNFGdayj8pp6tnZUhzDH,Bo Kaspers Orkester,I centrum,Fyrarättersmål,34,159080,False,0.818,0.394,0,-10.768,0,0.0369,0.83,4.51e-05,0.124,0.784,108.937,4,swedish
+83907,6zf6b2S8E2L3Z2iYiDFQfs,Lane 8,Brightest Lights,Brightest Lights (feat. POLIÇA),47,412800,False,0.698,0.641,5,-11.253,0,0.0397,0.323,0.826,0.114,0.262,125.012,4,progressive-house
+103942,7B4S6JlIRHwj0NEVit4qWk,Percy Sledge,"Music To Park By ""20 Great Romantic Hits""",Warm And Tender Love,0,184933,False,0.544,0.254,2,-13.058,1,0.0256,0.476,1.79e-05,0.481,0.579,83.218,4,soul
+92367,0udDJIWbHhgSIbpZavxm8I,BOØWY,MORAL,MASS AGE,32,192006,False,0.654,0.9,9,-4.053,1,0.117,0.0335,0.6,0.274,0.879,121.82,4,rockabilly
+36764,5D5ozxcof41qi9V6ypcAJ8,Triomphe,Patience,Patience,54,128727,False,0.741,0.488,5,-14.283,0,0.0427,0.354,0.768,0.0576,0.127,110.055,4,french
+31334,0mpb1FElaOrpYbd61hyfcR,Charli XCX;Rina Sawayama,Upbeat Pop,Beg for You,0,168053,False,0.788,0.945,9,-5.091,1,0.0599,0.223,2.97e-06,0.115,0.466,128.036,4,electro
+17775,2z1DR0bNunlqbO3uPRwvYD,Glee Cast;Kate Hudson,Glee: The Music presents Glease,There Are Worse Things I Could Do (Glee Cast Version) (feat. Kate Hudson),48,141560,False,0.406,0.494,7,-5.84,1,0.0332,0.561,0.0,0.123,0.223,99.854,3,club
+49076,1ISVUXqAoLrZTtukyCjwyL,Digital Punk;Carola,Harder Stylez: We Love The Bass,White Flag - Radio Edit,0,258997,False,0.466,0.95,5,-2.228,0,0.0753,0.0393,2.55e-06,0.188,0.244,154.99,4,hardstyle
+104418,46ttnqpXnqDRdWH7vAE0a1,Porta,Reset,Reset,31,271680,False,0.744,0.799,9,-4.528,0,0.284,0.201,0.0,0.173,0.656,86.948,4,spanish
+42883,2IruVijjcARK922tcbfBPw,Mortician,Re​-​Animated Dead Flesh,Claws Of Death,14,62426,True,0.419,0.694,11,-11.148,0,0.369,0.00969,0.879,0.169,0.154,123.351,5,grindcore
+9838,0dQfSf8Fxh5npCsCv6R6iQ,Elis Regina,Elis (Remastered),Casa No Campo - Remastered 2021,44,171530,False,0.509,0.368,0,-9.611,1,0.0573,0.317,1.67e-06,0.281,0.16,119.552,4,brazil
+96951,50jkMDHSMqSYl58N4m5eeP,Mantu Chhuria;Asima Panda;Abhinash Mishra,Sambalpuri Nagin Dance,Sambalpuri Nagin Dance,23,304008,False,0.633,0.956,0,-2.568,1,0.208,0.0814,2.05e-06,0.116,0.64,91.99,4,samba
+15047,3w1IGy0M8UmWfydMoD1RgE,Pink Sweat$,Coffee Chill,At My Worst,0,170344,False,0.813,0.415,0,-5.926,1,0.0349,0.777,0.0,0.131,0.667,91.921,4,chill
+45688,4KXDsTlpdUe78WsdNfnRDY,Maunalua,He Inoa,He Is The Only Reason,22,299680,False,0.509,0.267,3,-12.508,1,0.0256,0.742,0.0,0.114,0.242,81.958,4,guitar
+44155,34isqXjbTstbYwl2MfdzDq,Linkin Park,One More Light,Sorry for Now,55,203653,False,0.608,0.584,1,-6.652,1,0.0352,0.00995,0.0,0.203,0.251,94.956,4,grunge
+7756,2g2H6W3eqTmw2TDhOweik7,Tony Rice Unit,Unit Of Measure,Shenandoah,21,280106,False,0.443,0.112,2,-18.418,1,0.0474,0.968,0.786,0.125,0.219,123.839,4,bluegrass
+88705,1ri9ZUkBJVFUdgwzCnfcYs,Becky G;KAROL G,MAMIII,MAMIII,85,226088,False,0.843,0.7,4,-3.563,0,0.0803,0.0934,0.0,0.14,0.899,93.991,4,reggae
+9178,0EVhfRiVBGjrIUFyW0Aaut,Maneva,Tudo Vira Reggae II (Ao Vivo),Apelido Carinhoso / Cigana - Ao Vivo,48,381045,False,0.765,0.534,2,-6.867,1,0.101,0.258,4.82e-06,0.102,0.512,143.865,4,brazil
+77934,2fmvtJUQ3kpGyk4W5vNnns,Dilsinho;Sorriso Maroto,Juntos (Ao Vivo),1 Metro e 65 - Ao Vivo,41,185840,False,0.516,0.828,2,-6.133,1,0.0404,0.243,0.0,0.906,0.426,78.968,4,pagode
+10565,0MF391cptMRWJwkIynqf5V,Bassnectar;Jantsen;Fashawn;Zion I,Noise vs Beauty,"Lost in the Crowd (feat. Fashawn, Zion I)",38,212571,False,0.659,0.941,1,-2.388,0,0.0434,0.000387,0.0,0.415,0.861,140.018,4,breakbeat
+2357,7j56HrjR9cGzvekvZY3Faz,Fitz and The Tantrums,Fitz and The Tantrums,HandClap,65,193253,False,0.636,0.836,8,-3.004,1,0.0427,0.00609,0.000157,0.0828,0.715,139.956,4,alt-rock
+29904,1SlbKGl5Evbifvn0omh6r7,Ookay,Way That I Do,Way That I Do,34,185676,False,0.76,0.682,6,-7.072,0,0.0434,0.000618,4.48e-05,0.212,0.391,120.025,4,dubstep
+90542,19SrvhX7XkfvWwY6kGAv2X,Los Solitarios,12 Grandes exitos Vol. 2,No debes llorar,32,210973,False,0.549,0.479,2,-9.088,1,0.0258,0.276,6.97e-05,0.138,0.487,81.542,4,rock-n-roll
+11023,0IOM6VWcOOHtbjzXqyMd4U,Seal,Just Best Covers,Lean On Me,1,206746,False,0.636,0.516,0,-9.945,1,0.0318,0.708,6.34e-05,0.0699,0.472,77.883,4,british
+77041,4C24fGqRUrz3TyVt4uku2Y,Sorriso Maroto,"Ao Cubo, Ao Vivo, Em Cores",Reprise - Ao Vivo,59,166672,False,0.561,0.735,6,-6.847,0,0.0357,0.795,0.0,0.871,0.775,147.975,4,pagode
+16958,0DPcJVMHiqvl4oWuaG48lo,Wolfgang Amadeus Mozart;Jan Lisiecki,Mozart - A Classical Dawn,"12 Variations in C Major on ""Ah, vous dirai-je Maman"", K. 265/300e: Theme",11,57133,False,0.451,0.0159,0,-35.666,1,0.0644,0.991,0.877,0.0717,0.883,114.211,4,classical
+97230,2M3pgB4TfBkY5s4lTgFIO0,Matheus & Kauan,Se Melhorar Estraga (Ao Vivo),Nem Dói Mais - Ao Vivo,51,188102,False,0.498,0.93,9,-3.958,0,0.131,0.0793,0.0,0.754,0.427,159.833,4,sertanejo
+46182,0h4dIvM1wRBLLBhhmSDc5B,Critical Mass,Happy Hardcore Top 100,Dancing Together,24,189946,False,0.483,0.98,1,-6.196,1,0.0555,0.00434,0.832,0.254,0.794,161.704,4,happy
+56751,2fGRJzoiYJYAzlQAyBONMb,Ralph Castelli,Morning Sex,Morning Sex,75,175312,False,0.81,0.353,6,-9.536,1,0.0437,0.0473,0.000104,0.082,0.731,124.991,4,indie-pop
+87872,41ogaJbAuFHioAi4FFirz6,Los Hermanos,Ventura,Tá Bom,40,138746,False,0.78,0.472,5,-7.239,0,0.0304,0.745,4.71e-05,0.0984,0.837,98.099,4,r-n-b
+22523,0Z7nVJmfPLRjhtStJZh4hm,Skinless,Foreshadowing Our Demise,Foreshadowing Our Demise,22,237213,False,0.255,0.879,7,-8.779,1,0.131,8.82e-06,0.862,0.162,0.363,115.033,4,death-metal
+43700,5Vi0u7cGTcPrXk6ZOoppnp,Jethro Heston,My Love,My Love,61,156209,False,0.789,0.784,3,-4.623,0,0.0363,0.444,0.000114,0.257,0.567,126.014,4,groove
+1152,3V9QiKuxrKSX5TspNd0MlV,Bang Data,Maldito Carnaval,Bang Data,42,180973,False,0.605,0.835,6,-6.477,0,0.14,0.0764,0.0,0.122,0.903,171.958,4,afrobeat
+110065,1XPV4x6p6VkTvb4BJ70kCN,Sajanka,Oasis,Oasis,37,405000,False,0.332,0.73,6,-7.581,0,0.0455,0.00643,0.535,0.22,0.306,145.056,4,trance
+79237,02xd7yuAEiLOF7rt4zlPep,Yiruma,The Rewritten Memories,River Flows in You - Orchestra Version,57,285251,False,0.0863,0.201,4,-14.365,0,0.0355,0.915,0.943,0.113,0.0398,74.351,3,piano
+102833,0dOg1ySSI7NkpAe89Zo0b9,Bruce Springsteen,Born In The U.S.A.,Born in the U.S.A.,74,278680,False,0.398,0.952,4,-6.042,1,0.061,0.000373,7.75e-05,0.1,0.584,122.093,4,songwriter
+11699,1yoMdigYCXY5UrhTbGNEJp,Eric Burdon,Disciples Liberation The Ultimate Fantasy Playlist,Don't Let Me Be Misunderstood,0,157360,False,0.673,0.712,11,-7.858,0,0.0273,0.159,0.0,0.183,0.912,113.061,4,british
+34209,6HTVZeVQ9J6Uiq6tHESxU9,Radical Face,Ghost,"Welcome Home, Son",71,287634,False,0.587,0.497,6,-10.757,1,0.0307,0.723,0.782,0.142,0.401,144.972,3,folk
+15212,6IaSUc4wx1rzo8lGs4KOot,Hisohkah;WMD,School Rooftop (Slowed Down Version),School Rooftop - Slowed Down Version,68,193732,False,0.74,0.255,10,-7.293,1,0.0534,0.275,0.894,0.105,0.231,142.568,4,chill
+67005,2oiffhYxrg5NHiPDZubyqa,Daddy Yankee;Bad Bunny,Reggaeton Mix Perreito,X ÚLTIMA VEZ,2,192477,True,0.812,0.855,7,-3.725,1,0.0554,0.0789,0.000167,0.108,0.573,90.04,4,latin
+3519,26kVXR9aQXzDiKggPGnUQR,Gatlin,What If I Love You,What If I Love You,69,158360,False,0.743,0.666,11,-8.337,1,0.0546,0.432,1.77e-05,0.129,0.492,101.002,4,alternative
+39923,02WKGxS1NX7eJTgW1seICP,Vanessa Mai,METAMORPHOSE,Bitte Geh Nicht,38,131426,True,0.706,0.73,0,-5.681,1,0.052,0.662,1.93e-05,0.293,0.493,93.034,4,german
+24190,4FqwB59uy3uBxjCnzrTcxk,Inner City,Virgin Records: 40 Years Of Disruptions,Good Life,13,236386,False,0.727,0.859,4,-9.545,0,0.0532,0.147,0.0218,0.0361,0.94,121.3,4,detroit-techno
+51997,17x6eyS7sD6uqWfc8yn1EY,Don Omar,Última Misión Reggaeton,Dale Don Dale,0,212413,False,0.831,0.818,2,-7.827,1,0.0824,0.0245,0.000319,0.0892,0.819,95.022,4,hip-hop
+25652,2GuIRSthEpYN5MO6PGD7Vx,Polo & Pan,Dorothy,Dorothy,59,316372,False,0.803,0.427,8,-10.819,1,0.0509,0.0245,0.405,0.0953,0.439,118.008,4,disco
+37879,2p37dHdIy2EZTWspvqj5w6,DJ FERRAZ,Mega Funk De Passo em Passo,Mega Funk De Passo em Passo,43,386317,True,0.908,0.402,5,-10.883,1,0.149,0.0806,0.00157,0.151,0.623,130.039,4,funk
+280,4yRlTvPVfEyhXfp6GZurq9,Austin Plaine,Austin Plaine,Never Come Back Again,57,196240,False,0.594,0.695,8,-8.872,1,0.0259,0.19,3.58e-06,0.119,0.172,104.977,4,acoustic
+52448,48PInN8dqODOipDVE0k9HE,Faron Young,The Complete Capitol Hits Of Faron Young,I Hear You Talkin',14,128960,False,0.589,0.643,4,-11.424,1,0.0822,0.258,1.43e-05,0.153,0.863,90.732,4,honky-tonk
+28571,0X214IiDWGaV68nzAnyGZW,Oliverse,Play With Fire,Play With Fire,53,193600,False,0.472,0.979,11,-1.271,0,0.043,0.0474,0.00032,0.128,0.57,149.991,4,dub
+79338,6VpNGCU2ig4NQmsLfALdJU,Kate Bush,Never for Ever (2018 Remaster),Babooshka - 2018 Remaster,66,199226,False,0.49,0.362,5,-12.047,0,0.0382,0.762,1.14e-05,0.0671,0.292,108.866,4,piano
+99822,5GHY1DFWKz3Prg2V0Iodqo,Sinéad O'Connor,I Do Not Want What I Haven't Got,Nothing Compares 2 U,74,280040,False,0.512,0.574,5,-7.016,1,0.0273,0.0425,2.31e-05,0.105,0.161,119.917,4,singer-songwriter
+61792,0wJkk37eTKoecmJbeJ9EjY,Shiritsu Ebisu Chugaku,金八,金八DANCE MUSIC,18,326293,False,0.613,0.93,9,-1.73,1,0.145,0.0598,0.000936,0.85,0.79,150.092,4,j-idol
+110535,6HdmuUpOb8dBBwwPCPktCW,Kathryn Gallagher,I'll Get the Coffee,I'll Get the Coffee,50,199537,False,0.805,0.533,9,-5.658,1,0.0362,0.0276,0.0578,0.203,0.547,132.979,4,trance
+88187,4kW0cBnz4yS6cbFMpVtYYO,KAROL G,Feliz Cumpleaños con Perreo,"Ay, DiOs Mío!",1,189840,False,0.715,0.706,11,-4.423,1,0.195,0.496,0.00134,0.106,0.522,179.997,4,reggae
+39379,6VLOveGOgEGUwtodsFcXP3,Hans Zimmer,Hans Zimmer: Epic Scores,Mogadishu Blues,21,173520,False,0.489,0.105,7,-20.021,1,0.0442,0.699,0.728,0.0724,0.0806,99.399,4,german
+67742,3WNYZX9nMweT6S3s7BrEQ7,Thalia,Halloween 2022 Pop Vol. 4,Mujer Latina,0,218333,False,0.799,0.966,8,-5.408,0,0.0877,0.17,2.17e-05,0.198,0.961,126.839,4,latin
+7293,5F3d99d2ic4egeBwTWd0XQ,Greensky Bluegrass,All Access: Volume Two,Old Barns,26,332920,False,0.435,0.749,9,-7.075,1,0.0349,0.525,0.0568,0.223,0.567,109.084,4,bluegrass
+74339,1IqxyDK5u3elMKZOE1fE1T,Leo Jaime,Nada Mudou (Box) [Remasterizado],A Vida Não Presta - Remasterizado 2013,43,227400,False,0.564,0.699,11,-5.965,0,0.0288,0.304,1.78e-06,0.363,0.529,90.284,4,mpb
+87471,2WjLc16JdLH2V6FMk8VFsZ,João Penca E Seus Miquinhos Amestrados,Hot 20 - João Penca e Seus Miquinhos Amestrados,Popstar,44,227440,False,0.666,0.875,9,-5.95,1,0.0289,0.288,0.0,0.393,0.688,133.897,4,r-n-b
+58437,4KV5NvECUkyCCTTtllJxZW,Front 242,No Comment (Remastered),Lovely Day - Remastered,23,326800,False,0.607,0.799,6,-10.989,0,0.0558,0.000753,0.759,0.295,0.949,151.977,4,industrial
+66756,2FscUMN2YdzkHeDFwazC30,Cody;Heart;Mr. Primm;Scatter;Isaac Ice,"Helpsters, Vol. 2 (Apple TV+ Original Series Soundtrack)",Isaac Ice Rap,8,117777,False,0.906,0.824,2,-6.328,1,0.193,0.637,0.0,0.112,0.904,107.902,4,kids
+102871,2eVDxPgGKdLf3qSIvhCmJB,Sophie Pecora,I'm Fine,I'm Fine,41,171991,False,0.792,0.588,11,-6.58,1,0.131,0.348,0.0,0.207,0.775,90.096,4,songwriter
+47534,5wHu5Ht9C8tJ9L6HIxpb9c,Fiskales Ad-Hok,Fiesta,Resistiré,40,128573,False,0.325,0.933,5,-6.583,0,0.0504,4.06e-05,0.000489,0.377,0.806,78.66,4,hard-rock
+77037,7MJf15X5ecgZAXsvsEvesz,Sorriso Maroto,Eu Topo (Ao Vivo),Eu Topo - Ao Vivo,59,214965,False,0.603,0.719,9,-7.939,1,0.0424,0.647,0.0,0.874,0.698,151.886,4,pagode
+29332,7hCZVX8ogwzgszIKtkD6Bv,Jason Ross;Blanke;Chandler Leighton,One More Day (with Chandler Leighton),One More Day (with Chandler Leighton),47,272000,False,0.444,0.719,1,-3.513,0,0.0666,0.122,5.3e-06,0.115,0.159,149.941,4,dubstep
+83928,4GT1NVYkxsN3grh7zclyLa,Tujamo;VINNE;Murotani,Techno Party,Techno Party,60,197142,False,0.607,0.883,11,-6.75,1,0.0519,0.000438,0.426,0.368,0.036,126.023,4,progressive-house
+90596,5Ybp2ChtYg61zpl6vImNxR,Nelson Ned,Antologia (Volumen 2),Todavía Duele,32,206173,False,0.538,0.596,4,-9.853,1,0.0423,0.529,0.0,0.397,0.514,136.832,4,rock-n-roll
+86592,36YmakOxI0KQmbB063IKYz,Virus,Superficies de Placer,Superficies de Placer,41,266986,False,0.721,0.523,5,-12.212,0,0.0448,0.412,0.000259,0.131,0.377,93.94,4,punk
+56949,2CI0FjLbfzLlh8ftgFBHNy,Holly Humberstone,Best Alternative Pop Tunes,Haunted House,0,133226,False,0.366,0.269,9,-9.197,1,0.0439,0.871,0.0,0.101,0.238,127.523,4,indie-pop
+38946,4aNbYoDOmasKeeYVyFg1o5,Luca Brasi,ReWiggled,The Shimmie Shake,25,81016,False,0.467,0.905,0,-6.923,1,0.121,0.000145,0.000737,0.155,0.72,165.071,4,garage
+4090,4r4kqIofeGj6lms3R5m8Y0,Dmitri Shostakovich;Ares Trio,Babadjanian: Piano Trio - Shostakovich: Piano Trio No. 2,Piano Trio No. 2 in E Minor: III. Largo,1,378378,False,0.0819,0.0132,0,-25.217,1,0.0494,0.964,0.647,0.12,0.032,82.637,4,ambient
+95496,1MIfJSBqnWK7XqwbDvs6hZ,Orquesta Inmensidad,La Salsa de Hoy,La Distancia,30,365120,False,0.53,0.562,0,-7.46,1,0.0374,0.759,6.69e-06,0.0976,0.894,102.835,4,salsa
+58052,02cQ2pZO0282lsQcjtHV8O,Static-X,Start a War,Skinnyman,44,220200,False,0.582,0.961,1,-5.707,1,0.0482,0.00118,0.387,0.137,0.794,91.407,4,industrial
+7534,3SAxjaygRSzTN7mCjagVA8,Blue Moon Rising,Strange New World,Never Happy Till I'm Full Of Sorrow,22,193080,False,0.62,0.544,0,-7.923,1,0.0296,0.865,0.0143,0.12,0.845,147.964,4,bluegrass
+73051,4YlPfwx8aqehj7eSAhtS23,Jan Blomqvist,Disconnected,Maybe Not,50,293900,False,0.806,0.43,10,-13.023,0,0.0439,0.143,0.896,0.106,0.532,122.018,4,minimal-techno
+69239,6O7Yl28w1O5D6tggaYMjho,Kester,Yesu En Swantham (Christian Devotional Song),En Yesu En Sangeetham,34,333240,False,0.645,0.635,0,-4.436,1,0.0221,0.0565,0.0,0.181,0.741,91.974,4,malay
+42357,7vlFZMyaxB7pQIguVG89GI,Miasmatic Necrosis,Apex Profane,Baptism in Bile,14,52800,False,0.248,0.937,3,-5.454,1,0.0677,2.99e-05,0.846,0.437,0.0848,108.644,4,grindcore
+82489,5qDWGQOvrVfaIjC3N750Fi,Teenage Bottlerocket,Stealing the Covers,Why the Big Pause,24,90163,False,0.617,0.858,0,-5.596,1,0.137,0.00051,3.27e-05,0.135,0.278,115.788,4,power-pop
+56262,6dBUzqjtbnIa1TwYbyw5CM,TV Girl,French Exit,Lovers Rock,83,213920,False,0.559,0.871,5,-5.338,0,0.0397,7.53e-06,0.00545,0.096,0.572,104.97,4,indie-pop
+21062,4iSWQ5Eadn5tZvvG9XNzYN,Charly Black,You're Perfect,You're Perfect,57,196973,False,0.817,0.855,7,-3.282,0,0.244,0.318,0.0,0.0517,0.783,104.909,4,dancehall
+25180,3y788Rq4PghoDZJs3ret2K,Womack & Womack,Slow Down Soul,T.K.O.,0,257532,False,0.702,0.287,8,-18.079,0,0.0424,0.326,0.000184,0.0488,0.713,134.014,4,disco
+77442,6n5JD9ic7OyaKZn45d5ypf,Kamisa 10,"Pagode do K10 (Ao Vivo em Goiânia), Vol. 2",Deixa Tudo Como Tá / É Ilusão / Até Que Enfim - Ao Vivo,46,342050,True,0.591,0.736,8,-7.059,1,0.0392,0.742,0.0,0.145,0.61,149.968,4,pagode
+100941,55vd2LyuD0iXGg49RUxMNi,Lasse Stefanz;Monia Sjöström,Dig ska jag älska,Jackson,33,168680,False,0.641,0.878,5,-6.63,1,0.0382,0.188,1.02e-05,0.637,0.967,148.948,4,ska
+86612,1pkTvuXbKr4upKDTE67Nnb,Surf Curse,Magic Hour,Sugar,46,162840,False,0.611,0.695,6,-5.056,1,0.0612,0.112,0.000347,0.14,0.699,121.347,4,punk
+55408,0ekuaPp7dcww2tlJsa3imW,Salim–Sulaiman;Ayisha Abdul Basith;Salim Merchant,Salaam,Salaam,38,306994,False,0.511,0.468,7,-8.218,0,0.0305,0.762,0.0,0.0869,0.353,139.97,4,indian
+69401,5Rt77NLvpzdpk3LUcoLbZe,MC Couper;Young Maker,Scheme,Scheme,28,175119,True,0.772,0.611,7,-8.965,1,0.208,0.378,0.0,0.111,0.566,77.486,4,malay
+64927,5LhSIkQhAkINBgQZIyzS1i,Glenn Fredly;Audy,"Selamat Pagi, Dunia!",Terpesona,38,300720,False,0.558,0.723,7,-6.363,1,0.0294,0.213,0.00637,0.06,0.7,77.993,4,jazz
+98991,1NwlCKiQTi4Han3nJe4vG6,Stephen Sondheim;Glynis Johns;Len Cariou;Harold Hastings,A Little Night Music (Original Broadway Cast Recording),A Little Night Music: You Must Meet My Wife,20,247826,False,0.348,0.368,7,-9.389,1,0.0523,0.932,0.0,0.0957,0.262,78.582,3,show-tunes
+87804,0x3P0mHF0HOUMcsxmIUAno,Rodrigo Zin,Crocodile,Crocodile,41,228081,True,0.692,0.632,10,-4.242,0,0.0845,0.109,0.0,0.0904,0.626,82.54,4,r-n-b
